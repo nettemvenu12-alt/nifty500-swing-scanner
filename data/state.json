@@ -68,7 +68,19 @@
   "B:LTTS": "13:15",
   "F:NAM-INDIA": "14:45",
   "S:BHEL": "15:15",
-  "B:BAJAJHLDNG": "15:15"
+  "B:BAJAJHLDNG": "15:15",
+  "S:COFORGE": "17:01",
+  "S:PAYTM": "17:01",
+  "S:TVSMOTOR": "17:01",
+  "B:ENRIN": "17:01",
+  "B:OBEROIRLTY": "17:01",
+  "B:PHOENIXLTD": "17:01",
+  "B:FEDERALBNK": "17:01",
+  "B:NTPC": "17:01",
+  "B:DMART": "17:01",
+  "B:POWERGRID": "17:01",
+  "B:TORNTPHARM": "17:01",
+  "B:SRF": "17:01"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -180,7 +192,8 @@
   "2026-11-30:MOTHERSON": "OPEN",
   "2026-11-30:MANKIND": "OPEN",
   "2026-11-30:OBEROIRLTY": "OPEN",
-  "2026-11-30:LENSKART": "OPEN"
+  "2026-11-30:LENSKART": "OPEN",
+  "2026-11-30:PHOENIXLTD": "OPEN"
  },
  "weekly_sent": "2026-W48",
  "bigfalls_sent": "2026-11-30"
