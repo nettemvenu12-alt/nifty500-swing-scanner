@@ -65,7 +65,8 @@
   "B:MEESHO": "12:15",
   "S:ADANIPORTS": "13:15",
   "S:GAIL": "13:15",
-  "B:LTTS": "13:15"
+  "B:LTTS": "13:15",
+  "F:NAM-INDIA": "14:45"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -175,8 +176,10 @@
   "2026-11-30:FLUOROCHEM": "OPEN",
   "2026-11-30:BAJAJHLDNG": "OPEN",
   "2026-11-30:MOTHERSON": "OPEN",
-  "2026-11-30:MANKIND": "OPEN"
+  "2026-11-30:MANKIND": "OPEN",
+  "2026-11-30:OBEROIRLTY": "OPEN",
+  "2026-11-30:LENSKART": "OPEN"
  },
  "weekly_sent": "2026-W48",
- "bigfalls_sent": "2026-11-27"
+ "bigfalls_sent": "2026-11-30"
 }
