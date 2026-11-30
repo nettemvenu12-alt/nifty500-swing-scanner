@@ -52,7 +52,14 @@
   "S:DIVISLAB": "10:15",
   "S:BOSCHLTD": "10:15",
   "B:GODFRYPHLP": "10:15",
-  "B:LUPIN": "10:15"
+  "B:LUPIN": "10:15",
+  "S:NYKAA": "11:15",
+  "S:MOTHERSON": "11:15",
+  "S:PERSISTENT": "11:15",
+  "B:BOSCHLTD": "11:15",
+  "B:MRF": "11:15",
+  "B:HAL": "11:15",
+  "B:LODHA": "11:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -151,7 +158,14 @@
   "2026-11-30:FEDERALBNK": "OPEN",
   "2026-11-30:MCX": "OPEN",
   "2026-11-30:ANTHEM": "OPEN",
-  "2026-11-30:RADICO": "OPEN"
+  "2026-11-30:RADICO": "OPEN",
+  "2026-11-30:LODHA": "OPEN",
+  "2026-11-30:BOSCHLTD": "OPEN",
+  "2026-11-30:MEESHO": "OPEN",
+  "2026-11-30:HAL": "OPEN",
+  "2026-11-30:ETERNAL": "OPEN",
+  "2026-11-30:NYKAA": "OPEN",
+  "2026-11-30:SOLARINDS": "OPEN"
  },
  "weekly_sent": "2026-W48",
  "bigfalls_sent": "2026-11-27"
