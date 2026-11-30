@@ -59,7 +59,10 @@
   "B:BOSCHLTD": "11:15",
   "B:MRF": "11:15",
   "B:HAL": "11:15",
-  "B:LODHA": "11:15"
+  "B:LODHA": "11:15",
+  "S:FLUOROCHEM": "12:15",
+  "S:BAJAJHLDNG": "12:15",
+  "B:MEESHO": "12:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -165,7 +168,10 @@
   "2026-11-30:HAL": "OPEN",
   "2026-11-30:ETERNAL": "OPEN",
   "2026-11-30:NYKAA": "OPEN",
-  "2026-11-30:SOLARINDS": "OPEN"
+  "2026-11-30:SOLARINDS": "OPEN",
+  "2026-11-30:FLUOROCHEM": "OPEN",
+  "2026-11-30:BAJAJHLDNG": "OPEN",
+  "2026-11-30:MOTHERSON": "OPEN"
  },
  "weekly_sent": "2026-W48",
  "bigfalls_sent": "2026-11-27"
