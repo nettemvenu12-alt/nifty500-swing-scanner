@@ -54,7 +54,9 @@
   "S:POWERINDIA": "10:15",
   "S:BAJAJHLDNG": "10:15",
   "S:CHOLAFIN": "10:15",
-  "B:BDL": "10:15"
+  "B:BDL": "10:15",
+  "S:SOLARINDS": "11:15",
+  "F:ADANIGREEN": "11:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
