@@ -56,7 +56,9 @@
   "S:CHOLAFIN": "10:15",
   "B:BDL": "10:15",
   "S:SOLARINDS": "11:15",
-  "F:ADANIGREEN": "11:15"
+  "F:ADANIGREEN": "11:15",
+  "S:BANKINDIA": "12:15",
+  "B:ESCORTS": "12:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -90,7 +92,7 @@
   "2026-11-16:KPRMILL": "OPEN",
   "2026-11-17:GROWW": "OPEN",
   "2026-11-17:KPRMILL": "OPEN",
-  "2026-11-17:MAHABANK": "OPEN",
+  "2026-11-17:MAHABANK": "T1 HIT (running)",
   "2026-11-17:MOTILALOFS": "OPEN",
   "2026-11-17:TMCV": "OPEN",
   "2026-11-17:GVT&D": "OPEN",
@@ -177,7 +179,8 @@
   "2026-12-01:GLENMARK": "OPEN",
   "2026-12-01:ANTHEM": "OPEN",
   "2026-12-01:HAL": "OPEN",
-  "2026-12-01:BHEL": "OPEN"
+  "2026-12-01:BHEL": "OPEN",
+  "2026-12-01:SOLARINDS": "OPEN"
  },
  "weekly_sent": "2026-W48",
  "bigfalls_sent": "2026-11-30"
