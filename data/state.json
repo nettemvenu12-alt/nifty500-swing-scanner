@@ -61,7 +61,8 @@
   "B:ESCORTS": "12:15",
   "B:HAL": "13:15",
   "S:NYKAA": "14:45",
-  "F:TVSMOTOR": "14:45"
+  "F:TVSMOTOR": "14:45",
+  "B:SCHAEFFLER": "15:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
