@@ -52,7 +52,10 @@
   "B:UNOMINDA": "10:15",
   "B:BEL": "10:15",
   "S:LENSKART": "11:15",
-  "B:FORTIS": "11:15"
+  "B:FORTIS": "11:15",
+  "S:TATACOMM": "12:15",
+  "F:SCHAEFFLER": "12:15",
+  "F:BALKRISIND": "12:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -184,7 +187,8 @@
   "2026-12-03:APARINDS": "OPEN",
   "2026-12-03:MOTHERSON": "OPEN",
   "2026-12-03:FLUOROCHEM": "OPEN",
-  "2026-12-03:LENSKART": "OPEN"
+  "2026-12-03:LENSKART": "OPEN",
+  "2026-12-03:MEDANTA": "OPEN"
  },
  "weekly_sent": "2026-W48",
  "bigfalls_sent": "2026-12-02"
