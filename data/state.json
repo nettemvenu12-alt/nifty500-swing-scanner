@@ -41,7 +41,16 @@
   "S:BAJFINANCE": "09:15",
   "S:LICHSGFIN": "09:15",
   "S:360ONE": "09:15",
-  "S:SIEMENS": "09:15"
+  "S:SIEMENS": "09:15",
+  "S:APARINDS": "10:15",
+  "S:MOTHERSON": "10:15",
+  "S:ADANIPORTS": "10:15",
+  "S:DIVISLAB": "10:15",
+  "S:MCX": "10:15",
+  "S:AUROPHARMA": "10:15",
+  "B:ENRIN": "10:15",
+  "B:UNOMINDA": "10:15",
+  "B:BEL": "10:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -125,7 +134,7 @@
   "2026-11-26:LAURUSLABS": "OPEN",
   "2026-11-26:PRESTIGE": "OPEN",
   "2026-11-26:MCX": "T1 HIT (running)",
-  "2026-11-26:LODHA": "T1 HIT (running)",
+  "2026-11-26:LODHA": "T1 + EXIT AT COST",
   "2026-11-26:BAJAJHLDNG": "OPEN",
   "2026-11-26:DLF": "OPEN",
   "2026-11-27:MCX": "OPEN",
@@ -137,7 +146,7 @@
   "2026-11-27:SOLARINDS": "T1 HIT (running)",
   "2026-11-27:TORNTPHARM": "OPEN",
   "2026-11-30:ABB": "OPEN",
-  "2026-11-30:FEDERALBNK": "OPEN",
+  "2026-11-30:FEDERALBNK": "STOP",
   "2026-11-30:MCX": "OPEN",
   "2026-11-30:ANTHEM": "OPEN",
   "2026-11-30:RADICO": "OPEN",
@@ -168,7 +177,10 @@
   "2026-12-02:HAL": "OPEN",
   "2026-12-02:NYKAA": "OPEN",
   "2026-12-03:NYKAA": "OPEN",
-  "2026-12-03:COFORGE": "OPEN"
+  "2026-12-03:COFORGE": "OPEN",
+  "2026-12-03:UNOMINDA": "OPEN",
+  "2026-12-03:APARINDS": "OPEN",
+  "2026-12-03:MOTHERSON": "OPEN"
  },
  "weekly_sent": "2026-W48",
  "bigfalls_sent": "2026-12-02"
