@@ -35,7 +35,10 @@
   "S:MOTILALOFS": "09:15",
   "S:LICHSGFIN": "09:15",
   "S:360ONE": "09:15",
-  "S:PRESTIGE": "09:15"
+  "S:PRESTIGE": "09:15",
+  "S:TECHM": "10:15",
+  "S:AJANTPHARM": "10:15",
+  "S:OBEROIRLTY": "10:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -43,7 +46,7 @@
   "2026-11-13:PAYTM": "STOP",
   "2026-11-13:GVT&D": "OPEN",
   "2026-11-13:BHEL": "OPEN",
-  "2026-11-13:NEULANDLAB": "OPEN",
+  "2026-11-13:NEULANDLAB": "T1 HIT (running)",
   "2026-11-13:GESHIP": "OPEN",
   "2026-11-13:CRAFTSMAN": "T1 HIT (running)",
   "2026-11-12:PAYTM": "STOP",
@@ -172,7 +175,10 @@
   "2026-12-03:KPRMILL": "OPEN",
   "2026-12-03:ASTERDM": "OPEN",
   "2026-12-03:ADANIPORTS": "OPEN",
-  "2026-12-04:COFORGE": "OPEN"
+  "2026-12-04:COFORGE": "OPEN",
+  "2026-12-04:FLUOROCHEM": "OPEN",
+  "2026-12-04:TECHM": "OPEN",
+  "2026-12-04:GAIL": "OPEN"
  },
  "weekly_sent": "2026-W48",
  "bigfalls_sent": "2026-12-03"
