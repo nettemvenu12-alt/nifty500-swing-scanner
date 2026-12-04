@@ -47,7 +47,8 @@
   "S:AXISBANK": "13:15",
   "S:LENSKART": "13:15",
   "S:MCX": "13:15",
-  "S:ANTHEM": "13:15"
+  "S:ANTHEM": "13:15",
+  "S:PHOENIXLTD": "14:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -189,7 +190,9 @@
   "2026-12-04:TECHM": "OPEN",
   "2026-12-04:GAIL": "OPEN",
   "2026-12-04:KOTAKBANK": "OPEN",
-  "2026-12-04:AXISBANK": "OPEN"
+  "2026-12-04:AXISBANK": "OPEN",
+  "2026-12-04:MEDANTA": "OPEN",
+  "2026-12-04:LENSKART": "OPEN"
  },
  "weekly_sent": "2026-W48",
  "bigfalls_sent": "2026-12-03"
