@@ -38,7 +38,11 @@
   "S:PRESTIGE": "09:15",
   "S:TECHM": "10:15",
   "S:AJANTPHARM": "10:15",
-  "S:OBEROIRLTY": "10:15"
+  "S:OBEROIRLTY": "10:15",
+  "S:BOSCHLTD": "11:15",
+  "S:ABCAPITAL": "11:15",
+  "B:FLUOROCHEM": "11:15",
+  "B:HINDUNILVR": "11:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
