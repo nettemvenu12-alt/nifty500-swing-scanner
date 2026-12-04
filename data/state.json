@@ -43,7 +43,11 @@
   "S:ABCAPITAL": "11:15",
   "B:FLUOROCHEM": "11:15",
   "B:HINDUNILVR": "11:15",
-  "S:TATACOMM": "12:15"
+  "S:TATACOMM": "12:15",
+  "S:AXISBANK": "13:15",
+  "S:LENSKART": "13:15",
+  "S:MCX": "13:15",
+  "S:ANTHEM": "13:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -150,7 +154,7 @@
   "2026-11-30:ETERNAL": "OPEN",
   "2026-11-30:NYKAA": "OPEN",
   "2026-11-30:SOLARINDS": "OPEN",
-  "2026-11-30:FLUOROCHEM": "OPEN",
+  "2026-11-30:FLUOROCHEM": "T1 HIT (running)",
   "2026-11-30:BAJAJHLDNG": "OPEN",
   "2026-11-30:MOTHERSON": "OPEN",
   "2026-11-30:MANKIND": "OPEN",
@@ -184,7 +188,8 @@
   "2026-12-04:FLUOROCHEM": "OPEN",
   "2026-12-04:TECHM": "OPEN",
   "2026-12-04:GAIL": "OPEN",
-  "2026-12-04:KOTAKBANK": "OPEN"
+  "2026-12-04:KOTAKBANK": "OPEN",
+  "2026-12-04:AXISBANK": "OPEN"
  },
  "weekly_sent": "2026-W48",
  "bigfalls_sent": "2026-12-03"
