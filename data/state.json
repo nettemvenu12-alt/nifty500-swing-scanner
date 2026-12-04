@@ -42,7 +42,8 @@
   "S:BOSCHLTD": "11:15",
   "S:ABCAPITAL": "11:15",
   "B:FLUOROCHEM": "11:15",
-  "B:HINDUNILVR": "11:15"
+  "B:HINDUNILVR": "11:15",
+  "S:TATACOMM": "12:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -182,7 +183,8 @@
   "2026-12-04:COFORGE": "OPEN",
   "2026-12-04:FLUOROCHEM": "OPEN",
   "2026-12-04:TECHM": "OPEN",
-  "2026-12-04:GAIL": "OPEN"
+  "2026-12-04:GAIL": "OPEN",
+  "2026-12-04:KOTAKBANK": "OPEN"
  },
  "weekly_sent": "2026-W48",
  "bigfalls_sent": "2026-12-03"
