@@ -1,64 +1,63 @@
 # Nifty 500 Swing & BTST Scan — 2026-12-04
 
-_Generated 2026-12-04 15:15 IST_
+_Generated 2026-12-04 17:01 IST_
 
-**Market:** BULLISH (Nifty 500 24090.35, 1M 6.97%, RSI 62.1) · 58.2% stocks above 50 EMA · 50.6% above 200 EMA · 20 at 52W high
+**Market:** BULLISH (Nifty 500 24066.25, 1M 6.86%, RSI 61.7) · 58.2% stocks above 50 EMA · 49.8% above 200 EMA · 20 at 52W high
 
 ## ⭐ Top pick (simple answer: buy this one)
 
-**GROWW** – Billionbrains Garage Ventures Ltd. · ★★★★★ STRONG BUY · score 90.4/100
-Setup: A+ Momentum, 52W High · Buy ~₹241.72 · Stop ₹222.33 (-8.0%) · T1 ₹253.81 (+5%) · T2 ₹265.89 (+10%) · up to 60 days
+**FLUOROCHEM** – Gujarat Fluorochemicals Ltd. · ★★★★★ STRONG BUY · score 85.3/100
+Setup: Breakout, 52W High · Buy ~₹5180.3 · Stop ₹4764.19 (-8.0%) · T1 ₹5439.31 (+5%) · T2 ₹5698.33 (+10%) · up to 60 days
 
 ## Swing picks (hold up to 60 days, target 5–10%)
 
 | # | Stock | Rating | Score | Setup | Buy | Stop | T1 | T2 | Hist win% | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **GROWW** | ★★★★★ STRONG BUY | 90.4 | A+ Momentum, 52W High | 241.72 | 222.33 | 253.81 | 265.89 | 64.5 |  |
-| 2 | **BANKINDIA** | ★★★★★ STRONG BUY | 92.7 | A+ Momentum, Breakout | 169.02 | 158.25 | 177.47 | 185.92 | 70.3 |  |
-| 3 | **FLUOROCHEM** | ★★★★★ STRONG BUY | 88.1 | Breakout, 52W High | 5170.9 | 4754.96 | 5429.44 | 5687.99 | 61.2 |  |
-| 4 | **ABCAPITAL** | ★★★★☆ BUY | 74.6 | Pullback | 419.85 | 401.4 | 440.84 | 461.84 | 51.2 |  |
-| 5 | **TECHM** | ★★★★☆ BUY | 75.5 | Pullback | 916.9 | 853.45 | 962.75 | 1008.59 | 42.1 |  |
-| 6 | **COFORGE** | ★★★★☆ BUY | 71.0 | Pullback | 2118.4 | 1945.6 | 2224.32 | 2330.24 | 66.7 | Big sellers in bulk/block deals (₹2976 Cr net sold, 10 days) |
-| 7 | **LENSKART** | ★★★☆☆ ACCUMULATE | 69.4 | Pullback | 720.55 | 695.6 | 756.58 | 792.6 | 57.5 |  |
-| 8 | **TATACOMM** | ★★☆☆☆ WATCH | 55.4 | Pullback | 1760.3 | 1690.0 | 1848.32 | 1936.33 | 57.1 | Weekly trend not confirmed |
-| 9 | **TMCV** | ★★☆☆☆ WATCH | 52.2 | Pullback | 433.85 | 410.55 | 455.54 | 477.24 | 25.0 | Weekly trend not confirmed |
-| 10 | **AUROPHARMA** | ★★★★★ WATCHLIST | 93.2 | Uptrend | 1898.6 | 1790.28 | 1993.53 | 2088.46 | 66.7 |  |
-| 11 | **BSE** | ★★★★★ WATCHLIST | 87.4 | Uptrend | 4109.0 | 3807.5 | 4314.45 | 4519.9 | 75.0 |  |
-| 12 | **KOTAKBANK** | ★★★★★ WATCHLIST | 85.4 | Uptrend | 529.85 | 500.07 | 556.34 | 582.83 | 66.2 |  |
-| 13 | **DIVISLAB** | ★★★★★ WATCHLIST | 85.2 | Uptrend | 12804.0 | 11991.63 | 13444.2 | 14084.4 | 62.5 | Trading below today's VWAP – wait; RSI overbought – wait for dip |
-| 14 | **INDHOTEL** | ★★★★★ WATCHLIST | 84.0 | Uptrend | 905.7 | 877.9 | 950.99 | 996.27 | 72.7 |  |
-| 15 | **MEESHO** | ★★★★★ WATCHLIST | 84.0 | Uptrend | 268.5 | 248.8 | 281.92 | 295.35 | 66.2 | Big sellers in bulk/block deals (₹1780 Cr net sold, 10 days) |
-| 16 | **ANTHEM** | ★★★★★ WATCHLIST | 83.2 | Uptrend | 1042.3 | 966.41 | 1094.42 | 1146.53 | 66.2 |  |
-| 17 | **GLENMARK** | ★★★★★ WATCHLIST | 81.6 | Uptrend | 3030.4 | 2826.25 | 3181.92 | 3333.44 | 75.0 | RSI overbought – wait for dip |
-| 18 | **PETRONET** | ★★★★★ WATCHLIST | 81.6 | Uptrend | 342.5 | 324.19 | 359.62 | 376.75 | 60.0 |  |
-| 19 | **BOSCHLTD** | ★★★★★ WATCHLIST | 81.5 | Uptrend | 53885.0 | 50751.32 | 56579.25 | 59273.5 | 77.8 |  |
-| 20 | **ASTERDM** | ★★★★★ WATCHLIST | 81.2 | Uptrend | 770.8 | 725.1 | 809.34 | 847.88 | 69.2 |  |
-| 21 | **UNIONBANK** | ★★★★★ WATCHLIST | 81.1 | Uptrend | 209.38 | 203.1 | 219.85 | 230.32 | 72.7 |  |
-| 22 | **MEDANTA** | ★★★★★ WATCHLIST | 80.0 | Uptrend | 1463.8 | 1408.0 | 1536.99 | 1610.18 | 50.0 |  |
-| 23 | **MAHABANK** | ★★★★☆ WATCHLIST | 79.6 | Uptrend | 99.89 | 93.81 | 104.88 | 109.88 | 72.7 |  |
-| 24 | **MANKIND** | ★★★★☆ WATCHLIST | 79.2 | Uptrend | 2750.0 | 2601.5 | 2887.5 | 3025.0 | 66.2 | Trading below today's VWAP – wait |
-| 25 | **ETERNAL** | ★★★★☆ WATCHLIST | 79.0 | Uptrend | 372.55 | 360.35 | 391.18 | 409.8 | 75.0 |  |
+| 1 | **FLUOROCHEM** | ★★★★★ STRONG BUY | 85.3 | Breakout, 52W High | 5180.3 | 4764.19 | 5439.31 | 5698.33 | 61.2 |  |
+| 2 | **GROWW** | ★★★★★ STRONG BUY | 83.4 | A+ Momentum, 52W High | 241.09 | 221.7 | 253.14 | 265.2 | 64.5 |  |
+| 3 | **ABCAPITAL** | ★★★★☆ BUY | 71.6 | Pullback | 421.0 | 401.4 | 442.05 | 463.1 | 51.2 |  |
+| 4 | **COFORGE** | ★★★☆☆ ACCUMULATE | 66.6 | Pullback | 2122.0 | 1945.6 | 2228.1 | 2334.2 | 66.7 | Big sellers in bulk/block deals (₹2976 Cr net sold, 10 days) |
+| 5 | **TMCV** | ★☆☆☆☆ AVOID | 46.9 | Pullback | 433.55 | 410.55 | 455.23 | 476.9 | 25.0 | Weekly trend not confirmed |
+| 6 | **AUROPHARMA** | ★★★★★ WATCHLIST | 89.3 | Uptrend | 1901.6 | 1793.28 | 1996.68 | 2091.76 | 66.7 |  |
+| 7 | **MCX** | ★★★★★ WATCHLIST | 84.7 | Uptrend | 4112.3 | 3763.04 | 4317.91 | 4523.53 | 62.5 |  |
+| 8 | **KOTAKBANK** | ★★★★★ WATCHLIST | 83.7 | Uptrend | 529.95 | 500.17 | 556.45 | 582.95 | 66.2 |  |
+| 9 | **BANKINDIA** | ★★★★★ WATCHLIST | 83.5 | Uptrend | 168.59 | 158.25 | 177.02 | 185.45 | 71.4 |  |
+| 10 | **DIVISLAB** | ★★★★★ WATCHLIST | 83.5 | Uptrend | 12841.0 | 12028.63 | 13483.05 | 14125.1 | 62.5 | RSI overbought – wait for dip |
+| 11 | **LAURUSLABS** | ★★★★★ WATCHLIST | 83.1 | Uptrend | 2592.0 | 2390.06 | 2721.6 | 2851.2 | 63.6 |  |
+| 12 | **PETRONET** | ★★★★★ WATCHLIST | 81.5 | Uptrend | 345.0 | 326.3 | 362.25 | 379.5 | 60.0 |  |
+| 13 | **BSE** | ★★★★★ WATCHLIST | 81.4 | Uptrend | 4121.4 | 3819.9 | 4327.47 | 4533.54 | 75.0 |  |
+| 14 | **MEESHO** | ★★★★★ WATCHLIST | 81.2 | Uptrend | 268.7 | 248.8 | 282.14 | 295.57 | 66.2 | Big sellers in bulk/block deals (₹1780 Cr net sold, 10 days) |
+| 15 | **ASTERDM** | ★★★★★ WATCHLIST | 80.2 | Uptrend | 771.95 | 725.1 | 810.55 | 849.15 | 69.2 |  |
+| 16 | **INDHOTEL** | ★★★★☆ WATCHLIST | 79.0 | Uptrend | 905.85 | 877.9 | 951.14 | 996.43 | 72.7 |  |
+| 17 | **UNIONBANK** | ★★★★☆ WATCHLIST | 78.6 | Uptrend | 208.97 | 202.7 | 219.42 | 229.87 | 72.7 |  |
+| 18 | **ANTHEM** | ★★★★☆ WATCHLIST | 77.9 | Uptrend | 1042.4 | 966.51 | 1094.52 | 1146.64 | 66.2 |  |
+| 19 | **IDFCFIRSTB** | ★★★★☆ WATCHLIST | 77.3 | Uptrend | 86.5 | 83.9 | 90.82 | 95.15 | 85.7 |  |
+| 20 | **MANKIND** | ★★★★☆ WATCHLIST | 76.6 | Uptrend | 2750.0 | 2601.5 | 2887.5 | 3025.0 | 66.2 |  |
+| 21 | **PHOENIXLTD** | ★★★★☆ WATCHLIST | 76.6 | Uptrend | 2253.0 | 2185.41 | 2365.65 | 2478.3 | 66.7 |  |
+| 22 | **MEDANTA** | ★★★★☆ WATCHLIST | 76.4 | Uptrend | 1464.1 | 1408.0 | 1537.3 | 1610.51 | 50.0 |  |
+| 23 | **GLENMARK** | ★★★★☆ WATCHLIST | 76.2 | Uptrend | 3015.6 | 2811.45 | 3166.38 | 3317.16 | 75.0 | RSI overbought – wait for dip |
+| 24 | **KALYANKJIL** | ★★★★☆ WATCHLIST | 75.3 | Uptrend | 677.5 | 617.0 | 711.38 | 745.25 | 87.5 |  |
+| 25 | **BOSCHLTD** | ★★★★☆ WATCHLIST | 75.0 | Uptrend | 53995.0 | 50861.32 | 56694.75 | 59394.5 | 77.8 |  |
 
 ## BTST (buy near close today, sell tomorrow)
 
 | Stock | Rating | Close | Day % | Vol x | Stop | Target |
 |---|---|---|---|---|---|---|
-| **BANKINDIA** | ★★★★★ | 169.02 | 4.99 | 2.25 | 160.3 | 172.4 |
-| **FLUOROCHEM** | ★★★★★ | 5170.9 | 3.79 | 3.24 | 4946.9 | 5274.32 |
+| **FLUOROCHEM** | ★★★★★ | 5180.3 | 3.98 | 3.33 | 4946.9 | 5283.91 |
 
 ## Backtest (last ~3 years, all Nifty 500)
 
 | Setup | Trades | Hit +5% before stop | Hit +10% | Profitable % | Avg result % | Stopped % |
 |---|---|---|---|---|---|---|
-| A+ Momentum | 5164 | 63.3 | 33.1 | 63.4 | 1.44 | 36.4 |
+| A+ Momentum | 5163 | 63.3 | 33.1 | 63.4 | 1.44 | 36.5 |
 | Results Gap | 226 | 75.2 | 38.9 | 75.2 | 1.81 | 24.3 |
 | Breakout | 2923 | 66.2 | 34.1 | 66.6 | 1.51 | 33.2 |
 | 52W High | 3740 | 65.8 | 34.3 | 66.2 | 1.53 | 33.4 |
-| Squeeze | 2728 | 60.9 | 29.9 | 61.2 | 0.95 | 38.5 |
-| Pullback | 9426 | 57.5 | 29.7 | 57.6 | 1.08 | 42.3 |
+| Squeeze | 2727 | 60.9 | 29.8 | 61.2 | 0.95 | 38.6 |
+| Pullback | 9426 | 57.5 | 29.7 | 57.6 | 1.07 | 42.3 |
 
-BTST: 3970 trades · gap-up next day 71.9% · touched +1% next day 71.1% · avg open 0.42% · avg best 2.39%
+BTST: 3970 trades · gap-up next day 72.2% · touched +1% next day 71.1% · avg open 0.42% · avg best 2.39%
 
-## Live track record: 15 closed picks · win 40.0% · avg -3.3% · 69 open
+## Live track record: 15 closed picks · win 40.0% · avg -3.3% · 66 open
 
 > Educational screener, not investment advice. No system wins 99% of the time; always use the stop-loss and size positions so one loss is small.

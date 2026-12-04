@@ -51,7 +51,8 @@
   "S:PHOENIXLTD": "14:15",
   "S:LTTS": "14:45",
   "S:TMCV": "15:15",
-  "B:BANKINDIA": "15:15"
+  "B:BANKINDIA": "15:15",
+  "S:LAURUSLABS": "17:01"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -200,6 +201,6 @@
   "2026-12-04:BANKINDIA": "OPEN",
   "2026-12-04:ABCAPITAL": "OPEN"
  },
- "weekly_sent": "2026-W48",
+ "weekly_sent": "2026-W49",
  "bigfalls_sent": "2026-12-04"
 }
