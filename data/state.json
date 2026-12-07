@@ -55,7 +55,10 @@
   "B:TECHM": "11:15",
   "S:ZYDUSLIFE": "13:15",
   "S:TATACOMM": "15:16",
-  "B:LTTS": "15:16"
+  "B:LTTS": "15:16",
+  "S:BAJFINANCE": "17:00",
+  "S:MOTHERSON": "17:00",
+  "B:HCLTECH": "17:00"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
