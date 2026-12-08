@@ -53,7 +53,10 @@
   "S:DRREDDY": "10:15",
   "B:SRF": "10:15",
   "B:MAHABANK": "10:15",
-  "B:VBL": "10:15"
+  "B:VBL": "10:15",
+  "S:APARINDS": "11:15",
+  "S:ABCAPITAL": "11:15",
+  "B:INFY": "11:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -222,7 +225,9 @@
   "2026-12-08:ASTERDM": "OPEN",
   "2026-12-08:RADICO": "OPEN",
   "2026-12-08:PHOENIXLTD": "OPEN",
-  "2026-12-08:FLUOROCHEM": "OPEN"
+  "2026-12-08:FLUOROCHEM": "OPEN",
+  "2026-12-08:APARINDS": "OPEN",
+  "2026-12-08:BAJFINANCE": "OPEN"
  },
  "weekly_sent": "2026-W49",
  "bigfalls_sent": "2026-12-07"
