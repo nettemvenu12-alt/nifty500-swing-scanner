@@ -56,7 +56,9 @@
   "B:HCLTECH": "10:15",
   "B:NYKAA": "10:15",
   "S:MOTHERSON": "11:15",
-  "S:COFORGE": "11:15"
+  "S:COFORGE": "11:15",
+  "B:FLUOROCHEM": "12:15",
+  "B:BIOCON": "12:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -237,7 +239,9 @@
   "2026-12-09:MAHABANK": "OPEN",
   "2026-12-09:INDHOTEL": "OPEN",
   "2026-12-09:PETRONET": "OPEN",
-  "2026-12-09:APARINDS": "OPEN"
+  "2026-12-09:APARINDS": "OPEN",
+  "2026-12-09:FLUOROCHEM": "OPEN",
+  "2026-12-09:ZYDUSLIFE": "OPEN"
  },
  "weekly_sent": "2026-W49",
  "bigfalls_sent": "2026-12-08"
