@@ -46,7 +46,8 @@
   "S:FLUOROCHEM": "10:15",
   "S:GLENMARK": "10:15",
   "S:INDUSINDBK": "10:15",
-  "B:BIOCON": "10:15"
+  "B:BIOCON": "10:15",
+  "S:LAURUSLABS": "11:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -236,7 +237,8 @@
   "2026-12-10:MOTHERSON": "OPEN",
   "2026-12-10:ETERNAL": "OPEN",
   "2026-12-10:HAL": "OPEN",
-  "2026-12-10:PHOENIXLTD": "OPEN"
+  "2026-12-10:PHOENIXLTD": "OPEN",
+  "2026-12-10:NH": "OPEN"
  },
  "weekly_sent": "2026-W49",
  "bigfalls_sent": "2026-12-09"
