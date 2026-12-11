@@ -56,7 +56,8 @@
   "S:CHOLAFIN": "14:15",
   "S:OBEROIRLTY": "14:15",
   "S:PRESTIGE": "14:15",
-  "F:PATANJALI": "14:15"
+  "F:PATANJALI": "14:15",
+  "S:INDIGO": "14:45"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -229,7 +230,7 @@
   "2026-12-08:APARINDS": "OPEN",
   "2026-12-08:BAJFINANCE": "OPEN",
   "2026-12-08:BHEL": "OPEN",
-  "2026-12-08:DRREDDY": "OPEN",
+  "2026-12-08:DRREDDY": "STOP",
   "2026-12-09:NYKAA": "OPEN",
   "2026-12-09:ASTERDM": "OPEN",
   "2026-12-09:PHOENIXLTD": "OPEN",
@@ -254,8 +255,9 @@
   "2026-12-11:INDHOTEL": "OPEN",
   "2026-12-11:NYKAA": "OPEN",
   "2026-12-11:DLF": "OPEN",
-  "2026-12-11:BAJFINANCE": "OPEN"
+  "2026-12-11:BAJFINANCE": "OPEN",
+  "2026-12-11:PIDILITIND": "OPEN"
  },
  "weekly_sent": "2026-W49",
- "bigfalls_sent": "2026-12-10"
+ "bigfalls_sent": "2026-12-11"
 }
