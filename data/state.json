@@ -57,7 +57,8 @@
   "S:OBEROIRLTY": "14:15",
   "S:PRESTIGE": "14:15",
   "F:PATANJALI": "14:15",
-  "S:INDIGO": "14:45"
+  "S:INDIGO": "14:45",
+  "S:INDUSINDBK": "17:00"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -256,8 +257,9 @@
   "2026-12-11:NYKAA": "OPEN",
   "2026-12-11:DLF": "OPEN",
   "2026-12-11:BAJFINANCE": "OPEN",
-  "2026-12-11:PIDILITIND": "OPEN"
+  "2026-12-11:PIDILITIND": "OPEN",
+  "2026-12-11:MOTHERSON": "OPEN"
  },
- "weekly_sent": "2026-W49",
+ "weekly_sent": "2026-W50",
  "bigfalls_sent": "2026-12-11"
 }
