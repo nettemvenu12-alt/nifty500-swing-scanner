@@ -47,7 +47,9 @@
   "F:GVT&D": "11:15",
   "S:LAURUSLABS": "12:15",
   "S:BANKINDIA": "12:15",
-  "F:PIIND": "12:15"
+  "F:PIIND": "12:15",
+  "S:FLUOROCHEM": "13:15",
+  "S:ICICIBANK": "13:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
