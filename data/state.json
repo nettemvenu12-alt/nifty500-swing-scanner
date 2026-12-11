@@ -39,7 +39,11 @@
   "S:BAJAJHLDNG": "10:04",
   "S:MOTHERSON": "10:04",
   "S:EICHERMOT": "10:04",
-  "F:KALYANKJIL": "10:04"
+  "F:KALYANKJIL": "10:04",
+  "S:LGEINDIA": "10:15",
+  "S:KOTAKBANK": "10:15",
+  "B:NH": "10:15",
+  "B:SWIGGY": "10:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -234,7 +238,8 @@
   "2026-12-11:NH": "OPEN",
   "2026-12-11:PHOENIXLTD": "OPEN",
   "2026-12-11:MARICO": "OPEN",
-  "2026-12-11:INDHOTEL": "OPEN"
+  "2026-12-11:INDHOTEL": "OPEN",
+  "2026-12-11:NYKAA": "OPEN"
  },
  "weekly_sent": "2026-W49",
  "bigfalls_sent": "2026-12-10"
