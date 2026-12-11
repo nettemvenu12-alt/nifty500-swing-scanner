@@ -44,7 +44,10 @@
   "S:KOTAKBANK": "10:15",
   "B:NH": "10:15",
   "B:SWIGGY": "10:15",
-  "F:GVT&D": "11:15"
+  "F:GVT&D": "11:15",
+  "S:LAURUSLABS": "12:15",
+  "S:BANKINDIA": "12:15",
+  "F:PIIND": "12:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
