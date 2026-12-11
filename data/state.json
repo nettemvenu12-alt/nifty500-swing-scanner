@@ -35,7 +35,11 @@
   "S:MOTILALOFS": "09:15",
   "S:TORNTPHARM": "09:15",
   "F:HEXT": "09:15",
-  "F:APARINDS": "09:15"
+  "F:APARINDS": "09:15",
+  "S:BAJAJHLDNG": "10:04",
+  "S:MOTHERSON": "10:04",
+  "S:EICHERMOT": "10:04",
+  "F:KALYANKJIL": "10:04"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -161,7 +165,7 @@
   "2026-12-02:BHEL": "OPEN",
   "2026-12-02:HAL": "OPEN",
   "2026-12-02:NYKAA": "T1 HIT (running)",
-  "2026-12-03:NYKAA": "T1 HIT (running)",
+  "2026-12-03:NYKAA": "T1 + EXIT AT COST",
   "2026-12-03:COFORGE": "OPEN",
   "2026-12-03:UNOMINDA": "OPEN",
   "2026-12-03:APARINDS": "OPEN",
@@ -226,7 +230,11 @@
   "2026-12-10:ETERNAL": "OPEN",
   "2026-12-10:HAL": "OPEN",
   "2026-12-10:PHOENIXLTD": "OPEN",
-  "2026-12-10:NH": "OPEN"
+  "2026-12-10:NH": "OPEN",
+  "2026-12-11:NH": "OPEN",
+  "2026-12-11:PHOENIXLTD": "OPEN",
+  "2026-12-11:MARICO": "OPEN",
+  "2026-12-11:INDHOTEL": "OPEN"
  },
  "weekly_sent": "2026-W49",
  "bigfalls_sent": "2026-12-10"
