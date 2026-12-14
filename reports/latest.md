@@ -1,61 +1,63 @@
-# Nifty 500 Swing & BTST Scan — 2026-12-11
+# Nifty 500 Swing & BTST Scan — 2026-12-14
 
-_Generated 2026-12-11 17:00 IST_
+_Generated 2026-12-14 09:15 IST_
 
-**Market:** BULLISH (Nifty 500 24227.25, 1M 1.88%, RSI 61.8) · 55.8% stocks above 50 EMA · 52.2% above 200 EMA · 23 at 52W high
+**Market:** BULLISH (Nifty 500 24282.55, 1M 1.75%, RSI 62.9) · 59.0% stocks above 50 EMA · 52.6% above 200 EMA · 21 at 52W high
 
 ## ⭐ Top pick (simple answer: buy this one)
 
-**NYKAA** – FSN E-Commerce Ventures Ltd. · ★★★★★ STRONG BUY · score 81.7/100
-Setup: Pullback · Buy ~₹376.5 · Stop ₹350.69 (-6.9%) · T1 ₹395.32 (+5%) · T2 ₹414.15 (+10%) · up to 60 days
+**OBEROIRLTY** – Oberoi Realty Ltd. · ★★★★☆ BUY · score 71.9/100
+Setup: Pullback · Buy ~₹1911.3 · Stop ₹1853.96 (-3.0%) · T1 ₹2006.87 (+5%) · T2 ₹2102.43 (+10%) · up to 60 days
 
 ## Swing picks (hold up to 60 days, target 5–10%)
 
 | # | Stock | Rating | Score | Setup | Buy | Stop | T1 | T2 | Hist win% | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **NYKAA** | ★★★★★ STRONG BUY | 81.7 | Pullback | 376.5 | 350.69 | 395.32 | 414.15 | 65.5 |  |
-| 2 | **PHOENIXLTD** | ★★★★☆ BUY | 75.1 | Pullback | 2295.8 | 2176.3 | 2410.59 | 2525.38 | 62.1 |  |
-| 3 | **BAJFINANCE** | ★★★★☆ BUY | 71.4 | Pullback | 1096.0 | 1050.1 | 1150.8 | 1205.6 | 55.0 |  |
-| 4 | **MOTHERSON** | ★★★★☆ BUY | 70.9 | Pullback | 169.25 | 162.02 | 177.71 | 186.18 | 72.0 |  |
-| 5 | **DLF** | ★★★☆☆ ACCUMULATE | 68.4 | Pullback | 798.8 | 770.3 | 838.74 | 878.68 | 44.4 |  |
-| 6 | **TVSMOTOR** | ★★★☆☆ ACCUMULATE | 68.1 | Pullback | 4480.0 | 4272.6 | 4704.0 | 4928.0 | 67.5 |  |
-| 7 | **INDIGO** | ★★★☆☆ ACCUMULATE | 66.3 | Breakout | 5820.0 | 5485.56 | 6111.0 | 6402.0 | 50.0 |  |
-| 8 | **BAJAJHLDNG** | ★★★☆☆ ACCUMULATE | 63.2 | Pullback | 12175.0 | 11369.0 | 12783.75 | 13392.5 | 55.9 |  |
-| 9 | **INDUSINDBK** | ★★☆☆☆ WATCH | 59.7 | Pullback | 974.75 | 906.72 | 1023.49 | 1072.23 | 47.8 | Weekly trend not confirmed |
-| 10 | **CHOLAFIN** | ★★☆☆☆ WATCH | 51.2 | Pullback | 1782.7 | 1700.1 | 1871.83 | 1960.97 | 44.4 | Weekly trend not confirmed |
-| 11 | **MAHABANK** | ★★★★★ WATCHLIST | 89.6 | Uptrend | 107.16 | 98.34 | 112.52 | 117.88 | 72.7 |  |
-| 12 | **BANKBARODA** | ★★★★★ WATCHLIST | 83.8 | Uptrend | 300.75 | 282.04 | 315.79 | 330.83 | 70.0 |  |
-| 13 | **GAIL** | ★★★★★ WATCHLIST | 81.1 | Uptrend | 201.72 | 190.77 | 211.81 | 221.89 | 75.0 |  |
-| 14 | **TECHM** | ★★★★★ WATCHLIST | 80.4 | Uptrend | 955.5 | 886.5 | 1003.28 | 1051.05 | 83.3 |  |
-| 15 | **MARICO** | ★★★★★ WATCHLIST | 80.2 | Uptrend | 952.8 | 915.2 | 1000.44 | 1048.08 | 66.3 |  |
-| 16 | **NH** | ★★★★★ WATCHLIST | 80.2 | Uptrend | 2103.4 | 1974.74 | 2208.57 | 2313.74 | 50.0 |  |
-| 17 | **ASTERDM** | ★★★★☆ WATCHLIST | 79.8 | Uptrend | 793.55 | 731.75 | 833.23 | 872.9 | 69.2 |  |
-| 18 | **LAURUSLABS** | ★★★★☆ WATCHLIST | 79.8 | Uptrend | 2724.0 | 2527.41 | 2860.2 | 2996.4 | 63.6 |  |
-| 19 | **UNOMINDA** | ★★★★☆ WATCHLIST | 79.7 | Uptrend | 1436.0 | 1355.0 | 1507.8 | 1579.6 | 66.7 |  |
-| 20 | **ETERNAL** | ★★★★☆ WATCHLIST | 79.5 | Uptrend | 408.0 | 381.82 | 428.4 | 448.8 | 75.0 |  |
-| 21 | **LTTS** | ★★★★☆ WATCHLIST | 78.9 | Uptrend | 4449.4 | 4216.7 | 4671.87 | 4894.34 | 66.3 |  |
-| 22 | **BANKINDIA** | ★★★★☆ WATCHLIST | 78.7 | Uptrend | 179.1 | 164.92 | 188.06 | 197.01 | 71.4 |  |
-| 23 | **EICHERMOT** | ★★★★☆ WATCHLIST | 77.1 | Uptrend | 8301.0 | 7890.5 | 8716.05 | 9131.1 | 60.0 |  |
-| 24 | **GROWW** | ★★★★☆ WATCHLIST | 77.1 | Uptrend | 236.11 | 218.2 | 247.92 | 259.72 | 66.3 |  |
-| 25 | **INDHOTEL** | ★★★★☆ WATCHLIST | 76.6 | Uptrend | 920.25 | 881.2 | 966.26 | 1012.28 | 72.7 |  |
+| 1 | **OBEROIRLTY** | ★★★★☆ BUY | 71.9 | Pullback | 1911.3 | 1853.96 | 2006.87 | 2102.43 | 65.2 |  |
+| 2 | **MEDANTA** | ★★★☆☆ ACCUMULATE | 69.8 | Pullback | 1506.5 | 1408.0 | 1581.82 | 1657.15 | 45.8 |  |
+| 3 | **RADICO** | ★★★☆☆ ACCUMULATE | 66.9 | Pullback | 4690.0 | 4532.0 | 4924.5 | 5159.0 | 61.4 |  |
+| 4 | **BAJFINANCE** | ★★★☆☆ ACCUMULATE | 66.1 | Pullback | 1100.3 | 1050.1 | 1155.32 | 1210.33 | 52.2 |  |
+| 5 | **TORNTPHARM** | ★★★☆☆ ACCUMULATE | 61.8 | Pullback | 5046.5 | 4895.1 | 5298.82 | 5551.15 | 52.6 |  |
+| 6 | **PRESTIGE** | ★★★☆☆ ACCUMULATE | 61.5 | Pullback | 1798.0 | 1705.5 | 1887.9 | 1977.8 | 52.0 |  |
+| 7 | **BHEL** | ★★★☆☆ ACCUMULATE | 61.2 | Pullback | 438.9 | 421.3 | 460.84 | 482.79 | 64.1 |  |
+| 8 | **CHOLAFIN** | ★★☆☆☆ WATCH | 51.5 | Pullback | 1797.1 | 1700.1 | 1886.95 | 1976.81 | 44.4 | Weekly trend not confirmed |
+| 9 | **SIEMENS** | ★☆☆☆☆ AVOID | 42.0 | Pullback | 3689.4 | 3578.72 | 3873.87 | 4058.34 | 66.7 | Weekly trend not confirmed |
+| 10 | **KPRMILL** | ★★★★★ WATCHLIST | 82.0 | Uptrend | 1265.7 | 1176.6 | 1328.98 | 1392.27 | 55.6 |  |
+| 11 | **BOSCHLTD** | ★★★★★ WATCHLIST | 81.7 | Uptrend | 58640.0 | 55368.28 | 61572.0 | 64504.0 | 80.0 | RSI overbought – wait for dip |
+| 12 | **ASTERDM** | ★★★★★ WATCHLIST | 81.5 | Uptrend | 803.45 | 744.02 | 843.62 | 883.8 | 69.2 |  |
+| 13 | **ETERNAL** | ★★★★★ WATCHLIST | 80.1 | Uptrend | 409.1 | 384.32 | 429.56 | 450.01 | 75.0 |  |
+| 14 | **AUROPHARMA** | ★★★★★ WATCHLIST | 80.0 | Uptrend | 1931.1 | 1822.39 | 2027.65 | 2124.21 | 64.3 |  |
+| 15 | **TECHM** | ★★★★☆ WATCHLIST | 78.3 | Uptrend | 949.6 | 886.5 | 997.08 | 1044.56 | 71.4 |  |
+| 16 | **MAHABANK** | ★★★★☆ WATCHLIST | 77.3 | Uptrend | 104.65 | 97.03 | 109.88 | 115.12 | 72.7 |  |
+| 17 | **PHOENIXLTD** | ★★★★☆ WATCHLIST | 77.1 | Uptrend | 2320.0 | 2176.3 | 2436.0 | 2552.0 | 71.4 |  |
+| 18 | **LTTS** | ★★★★☆ WATCHLIST | 76.5 | Uptrend | 4435.5 | 4302.43 | 4657.28 | 4879.05 | 50.0 |  |
+| 19 | **MARICO** | ★★★★☆ WATCHLIST | 75.8 | Uptrend | 957.0 | 915.2 | 1004.85 | 1052.7 | 66.1 |  |
+| 20 | **NYKAA** | ★★★★☆ WATCHLIST | 75.8 | Uptrend | 375.6 | 354.5 | 394.38 | 413.16 | 50.0 |  |
+| 21 | **ZYDUSLIFE** | ★★★★☆ WATCHLIST | 75.8 | Uptrend | 1266.1 | 1193.34 | 1329.4 | 1392.71 | 66.7 |  |
+| 22 | **GLAXO** | ★★★★☆ WATCHLIST | 75.5 | Uptrend | 2896.9 | 2809.99 | 3041.74 | 3186.59 | 75.0 |  |
+| 23 | **GAIL** | ★★★★☆ WATCHLIST | 74.8 | Uptrend | 200.63 | 190.27 | 210.66 | 220.69 | 66.7 |  |
+| 24 | **KALYANKJIL** | ★★★★☆ WATCHLIST | 74.4 | Uptrend | 690.3 | 660.5 | 724.81 | 759.33 | 87.5 |  |
+| 25 | **NH** | ★★★★☆ WATCHLIST | 74.4 | Uptrend | 2128.9 | 2004.63 | 2235.34 | 2341.79 | 50.0 |  |
 
 ## BTST (buy near close today, sell tomorrow)
 
-No BTST setups today.
+| Stock | Rating | Close | Day % | Vol x | Stop | Target |
+|---|---|---|---|---|---|---|
+| **ENDURANCE** | ★★★★★ | 3000.9 | 8.81 | 7.63 | 2915.0 | 3060.92 |
 
 ## Backtest (last ~3 years, all Nifty 500)
 
 | Setup | Trades | Hit +5% before stop | Hit +10% | Profitable % | Avg result % | Stopped % |
 |---|---|---|---|---|---|---|
-| A+ Momentum | 5160 | 63.1 | 33.0 | 63.3 | 1.42 | 36.4 |
-| Results Gap | 225 | 75.6 | 38.7 | 75.6 | 1.84 | 23.6 |
-| Breakout | 2914 | 66.3 | 34.2 | 66.7 | 1.51 | 32.9 |
-| 52W High | 3758 | 65.9 | 34.3 | 66.3 | 1.53 | 33.3 |
-| Squeeze | 2702 | 60.8 | 29.9 | 61.2 | 0.95 | 38.5 |
-| Pullback | 9407 | 57.4 | 29.7 | 57.5 | 1.06 | 42.3 |
+| A+ Momentum | 5167 | 63.1 | 33.0 | 63.3 | 1.41 | 36.3 |
+| Results Gap | 224 | 75.4 | 38.4 | 75.4 | 1.84 | 23.7 |
+| Breakout | 2921 | 66.1 | 34.1 | 66.6 | 1.51 | 32.8 |
+| 52W High | 3765 | 65.7 | 34.3 | 66.2 | 1.53 | 33.3 |
+| Squeeze | 2704 | 60.8 | 29.8 | 61.2 | 0.94 | 38.5 |
+| Pullback | 9414 | 57.4 | 29.7 | 57.5 | 1.06 | 42.3 |
 
-BTST: 3989 trades · gap-up next day 71.8% · touched +1% next day 70.9% · avg open 0.42% · avg best 2.38%
+BTST: 3988 trades · gap-up next day 71.9% · touched +1% next day 70.9% · avg open 0.42% · avg best 2.38%
 
-## Live track record: 22 closed picks · win 45.5% · avg -2.74% · 86 open
+## Live track record: 22 closed picks · win 45.5% · avg -2.74% · 87 open
 
 > Educational screener, not investment advice. No system wins 99% of the time; always use the stop-loss and size positions so one loss is small.
