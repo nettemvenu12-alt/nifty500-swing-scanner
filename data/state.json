@@ -56,7 +56,9 @@
   "S:UNIONBANK": "10:15",
   "S:MOTILALOFS": "10:15",
   "S:HAL": "10:15",
-  "B:ASTERDM": "10:15"
+  "B:ASTERDM": "10:15",
+  "S:BAJAJHLDNG": "11:15",
+  "F:SWIGGY": "11:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -264,7 +266,8 @@
   "2026-12-14:TATACOMM": "OPEN",
   "2026-12-14:PERSISTENT": "OPEN",
   "2026-12-14:MEDANTA": "OPEN",
-  "2026-12-14:AJANTPHARM": "OPEN"
+  "2026-12-14:AJANTPHARM": "OPEN",
+  "2026-12-14:BAJAJHLDNG": "OPEN"
  },
  "weekly_sent": "2026-W50",
  "bigfalls_sent": "2026-12-11"
