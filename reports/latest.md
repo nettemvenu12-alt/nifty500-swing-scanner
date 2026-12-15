@@ -1,63 +1,63 @@
 # Nifty 500 Swing & BTST Scan — 2026-12-15
 
-_Generated 2026-12-15 14:15 IST_
+_Generated 2026-12-15 14:45 IST_
 
-**Market:** BULLISH (Nifty 500 24212.1, 1M 2.01%, RSI 61.3) · 56.2% stocks above 50 EMA · 53.0% above 200 EMA · 20 at 52W high
+**Market:** BULLISH (Nifty 500 24221.1, 1M 2.05%, RSI 61.6) · 56.6% stocks above 50 EMA · 53.4% above 200 EMA · 20 at 52W high
 
 ## ⭐ Top pick (simple answer: buy this one)
 
-**MOTHERSON** – Samvardhana Motherson International Ltd. · ★★★★☆ BUY · score 79.2/100
-Setup: Pullback · Buy ~₹170.18 · Stop ₹162.02 (-4.8%) · T1 ₹178.69 (+5%) · T2 ₹187.2 (+10%) · up to 60 days
+**TVSMOTOR** – TVS Motor Company Ltd. · ★★★☆☆ ACCUMULATE · score 67.5/100
+Setup: Pullback · Buy ~₹4484.3 · Stop ₹4240.0 (-5.4%) · T1 ₹4708.51 (+5%) · T2 ₹4932.73 (+10%) · up to 60 days
 
 ## Swing picks (hold up to 60 days, target 5–10%)
 
 | # | Stock | Rating | Score | Setup | Buy | Stop | T1 | T2 | Hist win% | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **MOTHERSON** | ★★★★☆ BUY | 79.2 | Pullback | 170.18 | 162.02 | 178.69 | 187.2 | 69.2 | Trading below today's VWAP – wait |
-| 2 | **TVSMOTOR** | ★★★☆☆ ACCUMULATE | 67.9 | Pullback | 4481.4 | 4240.0 | 4705.47 | 4929.54 | 67.5 |  |
-| 3 | **LENSKART** | ★★☆☆☆ WATCH | 59.5 | Pullback | 723.95 | 695.6 | 760.15 | 796.35 | 25.0 |  |
-| 4 | **BHEL** | ★★☆☆☆ WATCH | 58.3 | Pullback | 433.75 | 420.74 | 455.44 | 477.13 | 64.1 |  |
-| 5 | **ASTERDM** | ★★★★★ WATCHLIST | 88.5 | Uptrend | 856.5 | 790.53 | 899.32 | 942.15 | 69.2 |  |
-| 6 | **LAURUSLABS** | ★★★★★ WATCHLIST | 87.1 | Uptrend | 2813.1 | 2622.18 | 2953.76 | 3094.41 | 58.3 |  |
-| 7 | **EICHERMOT** | ★★★★★ WATCHLIST | 87.0 | Uptrend | 8512.0 | 8053.15 | 8937.6 | 9363.2 | 60.0 |  |
-| 8 | **MANKIND** | ★★★★★ WATCHLIST | 85.5 | Uptrend | 2833.1 | 2694.6 | 2974.76 | 3116.41 | 50.0 |  |
-| 9 | **TECHM** | ★★★★★ WATCHLIST | 83.1 | Uptrend | 964.9 | 896.42 | 1013.15 | 1061.39 | 71.4 | Trading below today's VWAP – wait |
-| 10 | **MEDANTA** | ★★★★★ WATCHLIST | 82.7 | Uptrend | 1529.0 | 1408.0 | 1605.45 | 1681.9 | 50.0 | Trading below today's VWAP – wait |
-| 11 | **GLENMARK** | ★★★★★ WATCHLIST | 82.1 | Uptrend | 3057.9 | 2885.6 | 3210.79 | 3363.69 | 75.0 |  |
-| 12 | **APOLLOHOSP** | ★★★★★ WATCHLIST | 81.5 | Uptrend | 9556.5 | 9097.58 | 10034.33 | 10512.15 | 50.0 |  |
-| 13 | **KALYANKJIL** | ★★★★★ WATCHLIST | 80.8 | Uptrend | 698.6 | 660.5 | 733.53 | 768.46 | 87.5 |  |
-| 14 | **UNOMINDA** | ★★★★☆ WATCHLIST | 78.6 | Uptrend | 1459.8 | 1355.0 | 1532.79 | 1605.78 | 66.7 |  |
-| 15 | **TATACOMM** | ★★★★☆ WATCHLIST | 76.7 | Uptrend | 1813.4 | 1700.0 | 1904.07 | 1994.74 | 60.0 | Trading below today's VWAP – wait |
-| 16 | **MAHABANK** | ★★★★☆ WATCHLIST | 75.4 | Uptrend | 103.72 | 97.03 | 108.91 | 114.09 | 72.7 | Trading below today's VWAP – wait |
-| 17 | **MCX** | ★★★★☆ WATCHLIST | 74.8 | Uptrend | 3976.0 | 3856.72 | 4174.8 | 4373.6 | 66.7 | Trading below today's VWAP – wait |
-| 18 | **HAL** | ★★★★☆ WATCHLIST | 73.9 | Uptrend | 5463.0 | 5299.11 | 5736.15 | 6009.3 | 61.5 |  |
-| 19 | **AUROPHARMA** | ★★★★☆ WATCHLIST | 73.4 | Uptrend | 1914.0 | 1824.0 | 2009.7 | 2105.4 | 64.3 |  |
-| 20 | **BSE** | ★★★★☆ WATCHLIST | 73.3 | Uptrend | 4062.0 | 3940.14 | 4265.1 | 4468.2 | 75.0 | Trading below today's VWAP – wait |
-| 21 | **ZYDUSLIFE** | ★★★★☆ WATCHLIST | 73.3 | Uptrend | 1267.8 | 1193.3 | 1331.19 | 1394.58 | 66.7 |  |
-| 22 | **INDHOTEL** | ★★★★☆ WATCHLIST | 72.8 | Uptrend | 911.9 | 884.54 | 957.5 | 1003.09 | 72.7 |  |
-| 23 | **BANKINDIA** | ★★★★☆ WATCHLIST | 72.6 | Uptrend | 175.18 | 160.99 | 183.94 | 192.7 | 62.5 | Trading below today's VWAP – wait |
-| 24 | **PHOENIXLTD** | ★★★★☆ WATCHLIST | 72.6 | Uptrend | 2317.0 | 2176.3 | 2432.85 | 2548.7 | 71.4 | Trading below today's VWAP – wait |
-| 25 | **GLAXO** | ★★★★☆ WATCHLIST | 72.5 | Uptrend | 2875.0 | 2788.75 | 3018.75 | 3162.5 | 75.0 | Trading below today's VWAP – wait |
+| 1 | **TVSMOTOR** | ★★★☆☆ ACCUMULATE | 67.5 | Pullback | 4484.3 | 4240.0 | 4708.51 | 4932.73 | 67.5 |  |
+| 2 | **LENSKART** | ★★★☆☆ ACCUMULATE | 60.5 | Pullback | 726.65 | 695.6 | 762.98 | 799.32 | 25.0 |  |
+| 3 | **SIEMENS** | ★★☆☆☆ WATCH | 59.2 | Pullback | 3705.0 | 3593.85 | 3890.25 | 4075.5 | 66.7 | Weekly trend not confirmed |
+| 4 | **ASTERDM** | ★★★★★ WATCHLIST | 89.7 | Uptrend | 859.1 | 792.83 | 902.05 | 945.01 | 69.2 |  |
+| 5 | **LAURUSLABS** | ★★★★★ WATCHLIST | 87.6 | Uptrend | 2823.5 | 2631.78 | 2964.68 | 3105.85 | 58.3 |  |
+| 6 | **MANKIND** | ★★★★★ WATCHLIST | 85.7 | Uptrend | 2832.6 | 2694.6 | 2974.23 | 3115.86 | 50.0 |  |
+| 7 | **EICHERMOT** | ★★★★★ WATCHLIST | 84.6 | Uptrend | 8478.5 | 8017.42 | 8902.43 | 9326.35 | 60.0 |  |
+| 8 | **GLENMARK** | ★★★★★ WATCHLIST | 84.0 | Uptrend | 3096.8 | 2885.6 | 3251.64 | 3406.48 | 75.0 |  |
+| 9 | **MEDANTA** | ★★★★★ WATCHLIST | 83.2 | Uptrend | 1528.0 | 1408.0 | 1604.4 | 1680.8 | 50.0 | Trading below today's VWAP – wait |
+| 10 | **ETERNAL** | ★★★★★ WATCHLIST | 82.3 | Uptrend | 410.0 | 384.8 | 430.5 | 451.0 | 75.0 |  |
+| 11 | **UNOMINDA** | ★★★★★ WATCHLIST | 80.5 | Uptrend | 1451.7 | 1355.0 | 1524.28 | 1596.87 | 66.7 |  |
+| 12 | **MAHABANK** | ★★★★☆ WATCHLIST | 78.0 | Uptrend | 104.03 | 97.03 | 109.23 | 114.43 | 72.7 |  |
+| 13 | **TECHM** | ★★★★☆ WATCHLIST | 78.0 | Uptrend | 962.25 | 893.77 | 1010.36 | 1058.48 | 71.4 | Trading below today's VWAP – wait |
+| 14 | **KALYANKJIL** | ★★★★☆ WATCHLIST | 77.4 | Uptrend | 697.5 | 660.5 | 732.38 | 767.25 | 87.5 |  |
+| 15 | **MOTHERSON** | ★★★★☆ WATCHLIST | 77.3 | Uptrend | 169.6 | 162.02 | 178.08 | 186.56 | 66.7 | Trading below today's VWAP – wait |
+| 16 | **AUROPHARMA** | ★★★★☆ WATCHLIST | 77.2 | Uptrend | 1912.4 | 1824.0 | 2008.02 | 2103.64 | 64.3 |  |
+| 17 | **CIPLA** | ★★★★☆ WATCHLIST | 75.3 | Uptrend | 1528.2 | 1453.9 | 1604.61 | 1681.02 | 66.1 |  |
+| 18 | **TORNTPHARM** | ★★★★☆ WATCHLIST | 75.3 | Uptrend | 5111.5 | 4905.0 | 5367.08 | 5622.65 | 45.5 |  |
+| 19 | **TATACOMM** | ★★★★☆ WATCHLIST | 74.9 | Uptrend | 1837.8 | 1700.0 | 1929.69 | 2021.58 | 60.0 | Trading below today's VWAP – wait |
+| 20 | **ZYDUSLIFE** | ★★★★☆ WATCHLIST | 74.9 | Uptrend | 1268.0 | 1193.5 | 1331.4 | 1394.8 | 66.7 |  |
+| 21 | **LT** | ★★★★☆ WATCHLIST | 74.4 | Uptrend | 4244.0 | 4080.0 | 4456.2 | 4668.4 | 50.0 |  |
+| 22 | **HAL** | ★★★★☆ WATCHLIST | 74.1 | Uptrend | 5482.0 | 5317.54 | 5756.1 | 6030.2 | 61.5 |  |
+| 23 | **MARICO** | ★★★★☆ WATCHLIST | 73.7 | Uptrend | 953.2 | 923.2 | 1000.86 | 1048.52 | 66.1 |  |
+| 24 | **NH** | ★★★★☆ WATCHLIST | 73.7 | Uptrend | 2072.0 | 1961.1 | 2175.6 | 2279.2 | 50.0 |  |
+| 25 | **DLF** | ★★★★☆ WATCHLIST | 73.5 | Uptrend | 807.2 | 770.3 | 847.56 | 887.92 | 63.6 |  |
 
 ## BTST (buy near close today, sell tomorrow)
 
 | Stock | Rating | Close | Day % | Vol x | Stop | Target |
 |---|---|---|---|---|---|---|
-| **ASTERDM** | ★★★★★ | 856.5 | 3.72 | 2.46 | 823.5 | 873.63 |
+| **ASTERDM** | ★★★★★ | 859.1 | 4.04 | 2.44 | 823.5 | 876.28 |
 
 ## Backtest (last ~3 years, all Nifty 500)
 
 | Setup | Trades | Hit +5% before stop | Hit +10% | Profitable % | Avg result % | Stopped % |
 |---|---|---|---|---|---|---|
-| A+ Momentum | 5173 | 63.0 | 32.9 | 63.2 | 1.41 | 36.4 |
+| A+ Momentum | 5174 | 62.9 | 32.9 | 63.2 | 1.4 | 36.4 |
 | Results Gap | 225 | 75.6 | 38.2 | 75.6 | 1.85 | 23.6 |
-| Breakout | 2926 | 66.0 | 33.9 | 66.6 | 1.49 | 32.9 |
-| 52W High | 3770 | 65.7 | 34.3 | 66.1 | 1.52 | 33.3 |
-| Squeeze | 2711 | 60.7 | 29.8 | 61.0 | 0.93 | 38.6 |
-| Pullback | 9425 | 57.3 | 29.7 | 57.5 | 1.06 | 42.4 |
+| Breakout | 2923 | 66.1 | 34.0 | 66.6 | 1.5 | 32.8 |
+| 52W High | 3767 | 65.7 | 34.3 | 66.1 | 1.52 | 33.3 |
+| Squeeze | 2711 | 60.7 | 29.8 | 61.1 | 0.93 | 38.5 |
+| Pullback | 9425 | 57.4 | 29.7 | 57.5 | 1.06 | 42.4 |
 
-BTST: 3988 trades · gap-up next day 71.8% · touched +1% next day 71.0% · avg open 0.42% · avg best 2.38%
+BTST: 3987 trades · gap-up next day 72.0% · touched +1% next day 71.0% · avg open 0.42% · avg best 2.39%
 
-## Live track record: 29 closed picks · win 55.2% · avg -1.67% · 84 open
+## Live track record: 29 closed picks · win 55.2% · avg -1.67% · 83 open
 
 > Educational screener, not investment advice. No system wins 99% of the time; always use the stop-loss and size positions so one loss is small.
