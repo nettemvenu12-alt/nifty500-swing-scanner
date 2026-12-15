@@ -29941,5 +29941,1733 @@
 "side": "SELL",
 "qty": 136091.0,
 "price": 36.99
+},
+{
+"date": "2026-12-14",
+"symbol": "ADFFOODS",
+"kind": "bulk",
+"client": "J4S FINANCIAL SOLUTIONS LLP",
+"side": "BUY",
+"qty": 694348.0,
+"price": 250.84
+},
+{
+"date": "2026-12-14",
+"symbol": "ADFFOODS",
+"kind": "bulk",
+"client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+"side": "BUY",
+"qty": 596401.0,
+"price": 249.92
+},
+{
+"date": "2026-12-14",
+"symbol": "ADFFOODS",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "BUY",
+"qty": 613237.0,
+"price": 251.6
+},
+{
+"date": "2026-12-14",
+"symbol": "ADFFOODS",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "SELL",
+"qty": 617305.0,
+"price": 251.77
+},
+{
+"date": "2026-12-14",
+"symbol": "ADFFOODS",
+"kind": "bulk",
+"client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+"side": "SELL",
+"qty": 596401.0,
+"price": 250.06
+},
+{
+"date": "2026-12-14",
+"symbol": "ADFFOODS",
+"kind": "bulk",
+"client": "J4S FINANCIAL SOLUTIONS LLP",
+"side": "SELL",
+"qty": 694348.0,
+"price": 250.99
+},
+{
+"date": "2026-12-14",
+"symbol": "AGARWALFT",
+"kind": "bulk",
+"client": "SMC GLOBAL SECURITIES LIMITED",
+"side": "SELL",
+"qty": 37500.0,
+"price": 22.8
+},
+{
+"date": "2026-12-14",
+"symbol": "AMBANIORGO",
+"kind": "bulk",
+"client": "U.K.VORA",
+"side": "BUY",
+"qty": 49000.0,
+"price": 216.78
+},
+{
+"date": "2026-12-14",
+"symbol": "AMBANIORGO",
+"kind": "bulk",
+"client": "SIDHACHAKRA ENTERPRISE LLP",
+"side": "SELL",
+"qty": 49000.0,
+"price": 216.78
+},
+{
+"date": "2026-12-14",
+"symbol": "APEX",
+"kind": "bulk",
+"client": "HRTI PRIVATE LIMITED",
+"side": "BUY",
+"qty": 157125.0,
+"price": 346.31
+},
+{
+"date": "2026-12-14",
+"symbol": "APEX",
+"kind": "bulk",
+"client": "HRTI PRIVATE LIMITED",
+"side": "SELL",
+"qty": 165425.0,
+"price": 347.36
+},
+{
+"date": "2026-12-14",
+"symbol": "ARIS",
+"kind": "bulk",
+"client": "MEENA ASHWIN KOTHARI",
+"side": "SELL",
+"qty": 602500.0,
+"price": 212.96
+},
+{
+"date": "2026-12-14",
+"symbol": "AVANTIFEED",
+"kind": "bulk",
+"client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+"side": "BUY",
+"qty": 831058.0,
+"price": 805.73
+},
+{
+"date": "2026-12-14",
+"symbol": "AVANTIFEED",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "BUY",
+"qty": 957185.0,
+"price": 804.55
+},
+{
+"date": "2026-12-14",
+"symbol": "AVANTIFEED",
+"kind": "bulk",
+"client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+"side": "SELL",
+"qty": 831058.0,
+"price": 806.06
+},
+{
+"date": "2026-12-14",
+"symbol": "AVANTIFEED",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "SELL",
+"qty": 957185.0,
+"price": 805.03
+},
+{
+"date": "2026-12-14",
+"symbol": "BAGDIGITAL",
+"kind": "bulk",
+"client": "ACME CORPORATE ADVISORS PRIVATE LIMITED",
+"side": "BUY",
+"qty": 129600.0,
+"price": 104.5
+},
+{
+"date": "2026-12-14",
+"symbol": "BAGDIGITAL",
+"kind": "bulk",
+"client": "RAMAN TALWAR",
+"side": "SELL",
+"qty": 129600.0,
+"price": 104.5
+},
+{
+"date": "2026-12-14",
+"symbol": "BAJAJHCARE",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "BUY",
+"qty": 191940.0,
+"price": 379.55
+},
+{
+"date": "2026-12-14",
+"symbol": "BAJAJHCARE",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "BUY",
+"qty": 370351.0,
+"price": 380.7
+},
+{
+"date": "2026-12-14",
+"symbol": "BAJAJHCARE",
+"kind": "bulk",
+"client": "ALGOCORE TRADING LLP",
+"side": "BUY",
+"qty": 264782.0,
+"price": 379.29
+},
+{
+"date": "2026-12-14",
+"symbol": "BAJAJHCARE",
+"kind": "bulk",
+"client": "J4S FINANCIAL SOLUTIONS LLP",
+"side": "BUY",
+"qty": 220719.0,
+"price": 380.88
+},
+{
+"date": "2026-12-14",
+"symbol": "BAJAJHCARE",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "SELL",
+"qty": 370351.0,
+"price": 381.15
+},
+{
+"date": "2026-12-14",
+"symbol": "BAJAJHCARE",
+"kind": "bulk",
+"client": "J4S FINANCIAL SOLUTIONS LLP",
+"side": "SELL",
+"qty": 220719.0,
+"price": 381.28
+},
+{
+"date": "2026-12-14",
+"symbol": "BAJAJHCARE",
+"kind": "bulk",
+"client": "ALGOCORE TRADING LLP",
+"side": "SELL",
+"qty": 264782.0,
+"price": 379.53
+},
+{
+"date": "2026-12-14",
+"symbol": "BAJAJHCARE",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "SELL",
+"qty": 192225.0,
+"price": 379.91
+},
+{
+"date": "2026-12-14",
+"symbol": "BALUFORGE",
+"kind": "bulk",
+"client": "MORGAN STANLEY ASIA SINGAPORE PTE",
+"side": "BUY",
+"qty": 1200000.0,
+"price": 518.75
+},
+{
+"date": "2026-12-14",
+"symbol": "BALUFORGE",
+"kind": "bulk",
+"client": "ARTHKUMBH VENTURES LLP",
+"side": "BUY",
+"qty": 640696.0,
+"price": 522.94
+},
+{
+"date": "2026-12-14",
+"symbol": "BALUFORGE",
+"kind": "bulk",
+"client": "ARTHKUMBH VENTURES LLP",
+"side": "SELL",
+"qty": 1375150.0,
+"price": 518.77
+},
+{
+"date": "2026-12-14",
+"symbol": "BI",
+"kind": "bulk",
+"client": "GUTTIKONDA RAJASEKHAR",
+"side": "BUY",
+"qty": 202827.0,
+"price": 126.52
+},
+{
+"date": "2026-12-14",
+"symbol": "DELHIVERY",
+"kind": "bulk",
+"client": "NEXUS VENTURES III LIMITED",
+"side": "SELL",
+"qty": 5343964.0,
+"price": 475.05
+},
+{
+"date": "2026-12-14",
+"symbol": "ELECTHERM",
+"kind": "bulk",
+"client": "ISHANI COMMODITIES PRIVATE LIMITED",
+"side": "BUY",
+"qty": 73184.0,
+"price": 595.0
+},
+{
+"date": "2026-12-14",
+"symbol": "ELECTHERM",
+"kind": "bulk",
+"client": "SANDEEP KUMAR SAWARMAL HISARIA",
+"side": "SELL",
+"qty": 73685.0,
+"price": 595.02
+},
+{
+"date": "2026-12-14",
+"symbol": "GMRAIRPORT",
+"kind": "bulk",
+"client": "GQG PARTNERS EMERGING MARKETS EQUITY FUND",
+"side": "SELL",
+"qty": 117782306.0,
+"price": 93.0
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "F3 ADVISORS PRIVATE LIMITED",
+"side": "BUY",
+"qty": 600000.0,
+"price": 149.91
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "IRAGE BROKING SERVICES LLP",
+"side": "BUY",
+"qty": 574369.0,
+"price": 153.29
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "BUY",
+"qty": 520454.0,
+"price": 153.64
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "BUY",
+"qty": 801689.0,
+"price": 154.53
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "A AND S TRADELINK",
+"side": "BUY",
+"qty": 526000.0,
+"price": 150.98
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "KIRI INDUSTRIES LIMITED",
+"side": "BUY",
+"qty": 1200000.0,
+"price": 152.0
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "KRONE FINSTOCK PRIVATE LIMITED",
+"side": "BUY",
+"qty": 1027788.0,
+"price": 152.18
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "CARE WEALTH ADVISORS LLP .",
+"side": "BUY",
+"qty": 650000.0,
+"price": 151.72
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+"side": "BUY",
+"qty": 523171.0,
+"price": 154.15
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+"side": "BUY",
+"qty": 602863.0,
+"price": 154.05
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
+"side": "BUY",
+"qty": 1500000.0,
+"price": 152.0
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "SETU SECURITIES PVT LTD",
+"side": "BUY",
+"qty": 400309.0,
+"price": 152.12
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+"side": "BUY",
+"qty": 570476.0,
+"price": 154.01
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "RELITRADE STOCK BROKING PVT. LTD.",
+"side": "BUY",
+"qty": 500000.0,
+"price": 153.0
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "GRT STRATEGIC VENTURES LLP",
+"side": "BUY",
+"qty": 641178.0,
+"price": 153.84
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED",
+"side": "BUY",
+"qty": 635670.0,
+"price": 151.36
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "A AND S TRADELINK",
+"side": "SELL",
+"qty": 80000.0,
+"price": 151.91
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "KRONE FINSTOCK PRIVATE LIMITED",
+"side": "SELL",
+"qty": 1027788.0,
+"price": 152.11
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "CARE WEALTH ADVISORS LLP .",
+"side": "SELL",
+"qty": 75000.0,
+"price": 155.0
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+"side": "SELL",
+"qty": 525671.0,
+"price": 154.37
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+"side": "SELL",
+"qty": 598863.0,
+"price": 154.23
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
+"side": "SELL",
+"qty": 1200000.0,
+"price": 150.8
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "SETU SECURITIES PVT LTD",
+"side": "SELL",
+"qty": 200303.0,
+"price": 157.68
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+"side": "SELL",
+"qty": 570476.0,
+"price": 154.16
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "RELITRADE STOCK BROKING PVT. LTD.",
+"side": "SELL",
+"qty": 500000.0,
+"price": 154.87
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "GRT STRATEGIC VENTURES LLP",
+"side": "SELL",
+"qty": 641178.0,
+"price": 153.95
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "IRAGE BROKING SERVICES LLP",
+"side": "SELL",
+"qty": 525061.0,
+"price": 153.95
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED",
+"side": "SELL",
+"qty": 635670.0,
+"price": 152.25
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "SELL",
+"qty": 506257.0,
+"price": 153.85
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "SELL",
+"qty": 801689.0,
+"price": 154.69
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "NOVA GLOBAL OPPORTUNITIES FUND PCC - TOUCHSTONE",
+"side": "SELL",
+"qty": 459327.0,
+"price": 153.23
+},
+{
+"date": "2026-12-14",
+"symbol": "GUJVICTORY",
+"kind": "bulk",
+"client": "ZEAL GLOBAL OPPORTUNITIES FUND",
+"side": "SELL",
+"qty": 688956.0,
+"price": 151.63
+},
+{
+"date": "2026-12-14",
+"symbol": "HUBTOWN",
+"kind": "bulk",
+"client": "ARIHANT CAPITAL MARKETS LIMITED",
+"side": "BUY",
+"qty": 720346.0,
+"price": 240.25
+},
+{
+"date": "2026-12-14",
+"symbol": "HUBTOWN",
+"kind": "bulk",
+"client": "ARIHANT CAPITAL MARKETS LIMITED",
+"side": "SELL",
+"qty": 723825.0,
+"price": 239.89
+},
+{
+"date": "2026-12-14",
+"symbol": "IEML",
+"kind": "bulk",
+"client": "SANJYOT RITESH NEMADE",
+"side": "BUY",
+"qty": 128000.0,
+"price": 30.97
+},
+{
+"date": "2026-12-14",
+"symbol": "IEML",
+"kind": "bulk",
+"client": "YASH DASHARATH GOTARANE",
+"side": "BUY",
+"qty": 106500.0,
+"price": 30.8
+},
+{
+"date": "2026-12-14",
+"symbol": "IEML",
+"kind": "bulk",
+"client": "SANJYOT RITESH NEMADE",
+"side": "SELL",
+"qty": 6000.0,
+"price": 31.1
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "PLUTUS WEALTH MANAGEMENT LLP",
+"side": "BUY",
+"qty": 296394.0,
+"price": 319.77
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "BUY",
+"qty": 470567.0,
+"price": 319.79
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "IMC INDIA SECURITIES PRIVATE LIMITED",
+"side": "BUY",
+"qty": 288787.0,
+"price": 321.26
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "QE SECURITIES LLP",
+"side": "BUY",
+"qty": 520306.0,
+"price": 318.11
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "J4S FINANCIAL SOLUTIONS LLP",
+"side": "BUY",
+"qty": 430129.0,
+"price": 320.01
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "J4S FINANCIAL SOLUTIONS LLP",
+"side": "BUY",
+"qty": 305912.0,
+"price": 319.5
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+"side": "BUY",
+"qty": 328611.0,
+"price": 319.67
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "BUY",
+"qty": 456143.0,
+"price": 319.04
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "HRTI PRIVATE LIMITED",
+"side": "BUY",
+"qty": 1055613.0,
+"price": 317.15
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "MARWADI SHARES AND FINANCE LTD.",
+"side": "BUY",
+"qty": 376123.0,
+"price": 321.41
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "PLUTUS WEALTH MANAGEMENT LLP",
+"side": "SELL",
+"qty": 296394.0,
+"price": 319.91
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "SELL",
+"qty": 456402.0,
+"price": 319.28
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "HRTI PRIVATE LIMITED",
+"side": "SELL",
+"qty": 1072765.0,
+"price": 318.31
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "GAURAV  CHANDRA",
+"side": "SELL",
+"qty": 484235.0,
+"price": 315.21
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "MARWADI SHARES AND FINANCE LTD.",
+"side": "SELL",
+"qty": 376123.0,
+"price": 316.48
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+"side": "SELL",
+"qty": 328611.0,
+"price": 319.8
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "J4S FINANCIAL SOLUTIONS LLP",
+"side": "SELL",
+"qty": 430129.0,
+"price": 320.33
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "SELL",
+"qty": 470567.0,
+"price": 320.14
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "IMC INDIA SECURITIES PRIVATE LIMITED",
+"side": "SELL",
+"qty": 236057.0,
+"price": 318.32
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "QE SECURITIES LLP",
+"side": "SELL",
+"qty": 520577.0,
+"price": 318.2
+},
+{
+"date": "2026-12-14",
+"symbol": "IVALUE",
+"kind": "bulk",
+"client": "J4S FINANCIAL SOLUTIONS LLP",
+"side": "SELL",
+"qty": 305912.0,
+"price": 319.8
+},
+{
+"date": "2026-12-14",
+"symbol": "LAXMICOT",
+"kind": "bulk",
+"client": "AMIT KUMAR JAIN",
+"side": "BUY",
+"qty": 117116.0,
+"price": 12.71
+},
+{
+"date": "2026-12-14",
+"symbol": "LAXMICOT",
+"kind": "bulk",
+"client": "AMIT KUMAR JAIN",
+"side": "SELL",
+"qty": 18816.0,
+"price": 12.88
+},
+{
+"date": "2026-12-14",
+"symbol": "MACOBSTECH",
+"kind": "bulk",
+"client": "ACME CORPORATE ADVISORS PRIVATE LIMITED",
+"side": "BUY",
+"qty": 126400.0,
+"price": 194.0
+},
+{
+"date": "2026-12-14",
+"symbol": "MACOBSTECH",
+"kind": "bulk",
+"client": "RAMAN TALWAR",
+"side": "SELL",
+"qty": 126400.0,
+"price": 194.0
+},
+{
+"date": "2026-12-14",
+"symbol": "MANAKCOAT",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "BUY",
+"qty": 633251.0,
+"price": 190.76
+},
+{
+"date": "2026-12-14",
+"symbol": "MANAKCOAT",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "BUY",
+"qty": 761739.0,
+"price": 191.87
+},
+{
+"date": "2026-12-14",
+"symbol": "MANAKCOAT",
+"kind": "bulk",
+"client": "ALGOCORE TRADING LLP",
+"side": "BUY",
+"qty": 665384.0,
+"price": 190.6
+},
+{
+"date": "2026-12-14",
+"symbol": "MANAKCOAT",
+"kind": "bulk",
+"client": "J4S FINANCIAL SOLUTIONS LLP",
+"side": "BUY",
+"qty": 608424.0,
+"price": 191.81
+},
+{
+"date": "2026-12-14",
+"symbol": "MANAKCOAT",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "SELL",
+"qty": 634908.0,
+"price": 190.91
+},
+{
+"date": "2026-12-14",
+"symbol": "MANAKCOAT",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "SELL",
+"qty": 761739.0,
+"price": 192.06
+},
+{
+"date": "2026-12-14",
+"symbol": "MANAKCOAT",
+"kind": "bulk",
+"client": "ALGOCORE TRADING LLP",
+"side": "SELL",
+"qty": 665384.0,
+"price": 190.77
+},
+{
+"date": "2026-12-14",
+"symbol": "MANAKCOAT",
+"kind": "bulk",
+"client": "J4S FINANCIAL SOLUTIONS LLP",
+"side": "SELL",
+"qty": 608424.0,
+"price": 191.95
+},
+{
+"date": "2026-12-14",
+"symbol": "MARSONS",
+"kind": "bulk",
+"client": "ARIHANT CAPITAL MARKETS LIMITED",
+"side": "BUY",
+"qty": 1055172.0,
+"price": 185.45
+},
+{
+"date": "2026-12-14",
+"symbol": "MARSONS",
+"kind": "bulk",
+"client": "ARIHANT CAPITAL MARKETS LIMITED",
+"side": "SELL",
+"qty": 1056934.0,
+"price": 191.29
+},
+{
+"date": "2026-12-14",
+"symbol": "MOMSBELIEF",
+"kind": "bulk",
+"client": "PROGNOSIS SECURITIES PVT. LTD",
+"side": "BUY",
+"qty": 45797.0,
+"price": 303.2
+},
+{
+"date": "2026-12-14",
+"symbol": "MOMSBELIEF",
+"kind": "bulk",
+"client": "TRADE STATION VENTURES",
+"side": "BUY",
+"qty": 150000.0,
+"price": 300.52
+},
+{
+"date": "2026-12-14",
+"symbol": "MOMSBELIEF",
+"kind": "bulk",
+"client": "VINEY GROWTH FUND",
+"side": "SELL",
+"qty": 163813.0,
+"price": 298.3
+},
+{
+"date": "2026-12-14",
+"symbol": "MOMSBELIEF",
+"kind": "bulk",
+"client": "PROGNOSIS SECURITIES PVT. LTD",
+"side": "SELL",
+"qty": 105297.0,
+"price": 300.7
+},
+{
+"date": "2026-12-14",
+"symbol": "NELCAST",
+"kind": "bulk",
+"client": "HRTI PRIVATE LIMITED",
+"side": "BUY",
+"qty": 627520.0,
+"price": 201.1
+},
+{
+"date": "2026-12-14",
+"symbol": "NELCAST",
+"kind": "bulk",
+"client": "J4S FINANCIAL SOLUTIONS LLP",
+"side": "BUY",
+"qty": 732885.0,
+"price": 202.43
+},
+{
+"date": "2026-12-14",
+"symbol": "NELCAST",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "BUY",
+"qty": 558463.0,
+"price": 203.07
+},
+{
+"date": "2026-12-14",
+"symbol": "NELCAST",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "BUY",
+"qty": 680192.0,
+"price": 202.25
+},
+{
+"date": "2026-12-14",
+"symbol": "NELCAST",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "SELL",
+"qty": 679006.0,
+"price": 202.38
+},
+{
+"date": "2026-12-14",
+"symbol": "NELCAST",
+"kind": "bulk",
+"client": "J4S FINANCIAL SOLUTIONS LLP",
+"side": "SELL",
+"qty": 732885.0,
+"price": 202.54
+},
+{
+"date": "2026-12-14",
+"symbol": "NELCAST",
+"kind": "bulk",
+"client": "HRTI PRIVATE LIMITED",
+"side": "SELL",
+"qty": 687807.0,
+"price": 201.49
+},
+{
+"date": "2026-12-14",
+"symbol": "NELCAST",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "SELL",
+"qty": 558463.0,
+"price": 203.22
+},
+{
+"date": "2026-12-14",
+"symbol": "POONAWALLA",
+"kind": "bulk",
+"client": "MAYANK PODDAR",
+"side": "SELL",
+"qty": 5000000.0,
+"price": 505.0
+},
+{
+"date": "2026-12-14",
+"symbol": "POONAWALLA",
+"kind": "block",
+"client": "BUOYANT CAPITAL PRIVATE LIMITED",
+"side": "BUY",
+"qty": 1400000.0,
+"price": 505.0
+},
+{
+"date": "2026-12-14",
+"symbol": "POONAWALLA",
+"kind": "block",
+"client": "KOTAK MAHINDRA MUTUAL FUND",
+"side": "BUY",
+"qty": 1025743.0,
+"price": 505.0
+},
+{
+"date": "2026-12-14",
+"symbol": "POONAWALLA",
+"kind": "block",
+"client": "SAGEONE-FLAGSHIP GROWTH OE FUND",
+"side": "BUY",
+"qty": 594059.0,
+"price": 505.0
+},
+{
+"date": "2026-12-14",
+"symbol": "POONAWALLA",
+"kind": "block",
+"client": "SAGEONE INVESTMENT MANAGERS LLP",
+"side": "BUY",
+"qty": 1980198.0,
+"price": 505.0
+},
+{
+"date": "2026-12-14",
+"symbol": "POONAWALLA",
+"kind": "block",
+"client": "MAYANK PODDAR",
+"side": "SELL",
+"qty": 5000000.0,
+"price": 505.0
+},
+{
+"date": "2026-12-14",
+"symbol": "QUICKHEAL",
+"kind": "bulk",
+"client": "HRTI PRIVATE LIMITED",
+"side": "BUY",
+"qty": 689046.0,
+"price": 245.11
+},
+{
+"date": "2026-12-14",
+"symbol": "QUICKHEAL",
+"kind": "bulk",
+"client": "PLUTUS WEALTH MANAGEMENT LLP",
+"side": "BUY",
+"qty": 410234.0,
+"price": 247.34
+},
+{
+"date": "2026-12-14",
+"symbol": "QUICKHEAL",
+"kind": "bulk",
+"client": "IRAGE BROKING SERVICES LLP",
+"side": "BUY",
+"qty": 459442.0,
+"price": 245.44
+},
+{
+"date": "2026-12-14",
+"symbol": "QUICKHEAL",
+"kind": "bulk",
+"client": "MARWADI SHARES AND FINANCE LTD.",
+"side": "BUY",
+"qty": 281202.0,
+"price": 250.83
+},
+{
+"date": "2026-12-14",
+"symbol": "QUICKHEAL",
+"kind": "bulk",
+"client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+"side": "BUY",
+"qty": 454181.0,
+"price": 245.11
+},
+{
+"date": "2026-12-14",
+"symbol": "QUICKHEAL",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "BUY",
+"qty": 310553.0,
+"price": 248.02
+},
+{
+"date": "2026-12-14",
+"symbol": "QUICKHEAL",
+"kind": "bulk",
+"client": "HRTI PRIVATE LIMITED",
+"side": "SELL",
+"qty": 640369.0,
+"price": 244.66
+},
+{
+"date": "2026-12-14",
+"symbol": "QUICKHEAL",
+"kind": "bulk",
+"client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+"side": "SELL",
+"qty": 456309.0,
+"price": 245.31
+},
+{
+"date": "2026-12-14",
+"symbol": "QUICKHEAL",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "SELL",
+"qty": 310553.0,
+"price": 248.23
+},
+{
+"date": "2026-12-14",
+"symbol": "QUICKHEAL",
+"kind": "bulk",
+"client": "MARWADI SHARES AND FINANCE LTD.",
+"side": "SELL",
+"qty": 281202.0,
+"price": 245.74
+},
+{
+"date": "2026-12-14",
+"symbol": "QUICKHEAL",
+"kind": "bulk",
+"client": "PLUTUS WEALTH MANAGEMENT LLP",
+"side": "SELL",
+"qty": 410234.0,
+"price": 247.48
+},
+{
+"date": "2026-12-14",
+"symbol": "QUICKHEAL",
+"kind": "bulk",
+"client": "IRAGE BROKING SERVICES LLP",
+"side": "SELL",
+"qty": 333597.0,
+"price": 246.46
+},
+{
+"date": "2026-12-14",
+"symbol": "RATNAVEER",
+"kind": "bulk",
+"client": "ARIHANT CAPITAL MARKETS LIMITED",
+"side": "BUY",
+"qty": 441572.0,
+"price": 495.53
+},
+{
+"date": "2026-12-14",
+"symbol": "RATNAVEER",
+"kind": "bulk",
+"client": "ARIHANT CAPITAL MARKETS LIMITED",
+"side": "SELL",
+"qty": 441572.0,
+"price": 500.99
+},
+{
+"date": "2026-12-14",
+"symbol": "RELIABLE",
+"kind": "bulk",
+"client": "JE KE INVESTMENTS",
+"side": "BUY",
+"qty": 77000.0,
+"price": 116.82
+},
+{
+"date": "2026-12-14",
+"symbol": "RELIABLE",
+"kind": "bulk",
+"client": "SMITAL SURESH THAKKAR",
+"side": "BUY",
+"qty": 300000.0,
+"price": 120.0
+},
+{
+"date": "2026-12-14",
+"symbol": "RELIABLE",
+"kind": "bulk",
+"client": "REAL OUTSOURCING SERVICES LIMITED",
+"side": "SELL",
+"qty": 69010.0,
+"price": 120.0
+},
+{
+"date": "2026-12-14",
+"symbol": "RELIABLE",
+"kind": "bulk",
+"client": "SMITAL SURESH THAKKAR",
+"side": "SELL",
+"qty": 77000.0,
+"price": 116.82
+},
+{
+"date": "2026-12-14",
+"symbol": "RELIABLE",
+"kind": "bulk",
+"client": "L7 HITECH PRIVATE LIMITED",
+"side": "SELL",
+"qty": 110009.0,
+"price": 120.0
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "QE SECURITIES LLP",
+"side": "BUY",
+"qty": 990588.0,
+"price": 82.36
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+"side": "BUY",
+"qty": 1223033.0,
+"price": 83.34
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "ALGOCORE TRADING LLP",
+"side": "BUY",
+"qty": 2238965.0,
+"price": 83.34
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
+"side": "BUY",
+"qty": 971308.0,
+"price": 82.98
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "IRAGE BROKING SERVICES LLP",
+"side": "BUY",
+"qty": 1249423.0,
+"price": 83.35
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "IMC INDIA SECURITIES PRIVATE LIMITED",
+"side": "BUY",
+"qty": 1052276.0,
+"price": 83.48
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "BUY",
+"qty": 2802021.0,
+"price": 83.44
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "BUY",
+"qty": 1817637.0,
+"price": 83.27
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "J4S FINANCIAL SOLUTIONS LLP",
+"side": "BUY",
+"qty": 1347075.0,
+"price": 83.15
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "J4S FINANCIAL SOLUTIONS LLP",
+"side": "SELL",
+"qty": 1347075.0,
+"price": 83.24
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
+"side": "SELL",
+"qty": 971308.0,
+"price": 83.02
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "QE SECURITIES LLP",
+"side": "SELL",
+"qty": 1041804.0,
+"price": 82.64
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "IMC INDIA SECURITIES PRIVATE LIMITED",
+"side": "SELL",
+"qty": 522540.0,
+"price": 83.03
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "IRAGE BROKING SERVICES LLP",
+"side": "SELL",
+"qty": 1338223.0,
+"price": 83.4
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "SELL",
+"qty": 1817141.0,
+"price": 83.34
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "ALGOCORE TRADING LLP",
+"side": "SELL",
+"qty": 2238965.0,
+"price": 83.38
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+"side": "SELL",
+"qty": 1223033.0,
+"price": 83.38
+},
+{
+"date": "2026-12-14",
+"symbol": "ROTO",
+"kind": "bulk",
+"client": "MICROCURVES TRADING PRIVATE LIMITED",
+"side": "SELL",
+"qty": 2802021.0,
+"price": 83.54
+},
+{
+"date": "2026-12-14",
+"symbol": "SAKSOFT",
+"kind": "bulk",
+"client": "HRTI PRIVATE LIMITED",
+"side": "BUY",
+"qty": 907808.0,
+"price": 171.66
+},
+{
+"date": "2026-12-14",
+"symbol": "SAKSOFT",
+"kind": "bulk",
+"client": "HRTI PRIVATE LIMITED",
+"side": "SELL",
+"qty": 905602.0,
+"price": 171.56
+},
+{
+"date": "2026-12-14",
+"symbol": "SAWALIYA",
+"kind": "bulk",
+"client": "KAILASH KABRA",
+"side": "BUY",
+"qty": 100200.0,
+"price": 170.04
+},
+{
+"date": "2026-12-14",
+"symbol": "SFABTECH",
+"kind": "bulk",
+"client": "CRAFT EMERGING MARKET FUND PCC-CITADEL CAPITAL FUND",
+"side": "BUY",
+"qty": 500000.0,
+"price": 77.4
+},
+{
+"date": "2026-12-14",
+"symbol": "SFABTECH",
+"kind": "bulk",
+"client": "MUTHA MANISH",
+"side": "BUY",
+"qty": 104000.0,
+"price": 79.95
+},
+{
+"date": "2026-12-14",
+"symbol": "SFABTECH",
+"kind": "bulk",
+"client": "ATIVEER FINANCE CONSULTANTS LIMITED",
+"side": "BUY",
+"qty": 370000.0,
+"price": 79.95
+},
+{
+"date": "2026-12-14",
+"symbol": "SFABTECH",
+"kind": "bulk",
+"client": "KAMLESH JITENDRA JHAVERI",
+"side": "BUY",
+"qty": 264000.0,
+"price": 80.03
+},
+{
+"date": "2026-12-14",
+"symbol": "SFABTECH",
+"kind": "bulk",
+"client": "AMIT RAJENDRA PRASAD AGARWAL",
+"side": "BUY",
+"qty": 500000.0,
+"price": 79.95
+},
+{
+"date": "2026-12-14",
+"symbol": "SFABTECH",
+"kind": "bulk",
+"client": "SHIV PARVATI LEASING PRIVATE LIMITED",
+"side": "BUY",
+"qty": 126000.0,
+"price": 79.95
+},
+{
+"date": "2026-12-14",
+"symbol": "SFABTECH",
+"kind": "bulk",
+"client": "KIFS  ENTERPRISE",
+"side": "BUY",
+"qty": 130000.0,
+"price": 80.39
+},
+{
+"date": "2026-12-14",
+"symbol": "SFABTECH",
+"kind": "bulk",
+"client": "RGSL INVESTMENT LVF 1",
+"side": "SELL",
+"qty": 602000.0,
+"price": 79.95
+},
+{
+"date": "2026-12-14",
+"symbol": "SHALPAINTS",
+"kind": "bulk",
+"client": "HRTI PRIVATE LIMITED",
+"side": "BUY",
+"qty": 1107108.0,
+"price": 140.49
+},
+{
+"date": "2026-12-14",
+"symbol": "SHALPAINTS",
+"kind": "bulk",
+"client": "HJS SECURITIES PRIVATE LIMITED",
+"side": "BUY",
+"qty": 706676.0,
+"price": 139.5
+},
+{
+"date": "2026-12-14",
+"symbol": "SHALPAINTS",
+"kind": "bulk",
+"client": "FIELDKRAFT TRADING PRIVATE LIMITED",
+"side": "BUY",
+"qty": 1772526.0,
+"price": 140.35
+},
+{
+"date": "2026-12-14",
+"symbol": "SHALPAINTS",
+"kind": "bulk",
+"client": "QE SECURITIES LLP",
+"side": "BUY",
+"qty": 937832.0,
+"price": 140.64
+},
+{
+"date": "2026-12-14",
+"symbol": "SHALPAINTS",
+"kind": "bulk",
+"client": "HRTI PRIVATE LIMITED",
+"side": "SELL",
+"qty": 1155676.0,
+"price": 140.82
+},
+{
+"date": "2026-12-14",
+"symbol": "SHALPAINTS",
+"kind": "bulk",
+"client": "QE SECURITIES LLP",
+"side": "SELL",
+"qty": 949613.0,
+"price": 140.42
+},
+{
+"date": "2026-12-14",
+"symbol": "SHALPAINTS",
+"kind": "bulk",
+"client": "HJS SECURITIES PRIVATE LIMITED",
+"side": "SELL",
+"qty": 706010.0,
+"price": 139.49
+},
+{
+"date": "2026-12-14",
+"symbol": "SHALPAINTS",
+"kind": "bulk",
+"client": "FIELDKRAFT TRADING PRIVATE LIMITED",
+"side": "SELL",
+"qty": 2217407.0,
+"price": 139.77
+},
+{
+"date": "2026-12-14",
+"symbol": "STUDDS",
+"kind": "bulk",
+"client": "PGIM INDIA EQUITY GROWTH OPPORTUNITIES FUND SERIES II",
+"side": "BUY",
+"qty": 300000.0,
+"price": 531.34
+},
+{
+"date": "2026-12-14",
+"symbol": "STYLEBAAZA",
+"kind": "bulk",
+"client": "LIFE LINE MARKETING PVT LTD.",
+"side": "SELL",
+"qty": 441000.0,
+"price": 641.04
+},
+{
+"date": "2026-12-14",
+"symbol": "SUBEXLTD",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "BUY",
+"qty": 2871072.0,
+"price": 21.8
+},
+{
+"date": "2026-12-14",
+"symbol": "SUBEXLTD",
+"kind": "bulk",
+"client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+"side": "SELL",
+"qty": 2871072.0,
+"price": 21.81
+},
+{
+"date": "2026-12-14",
+"symbol": "SWIGGY",
+"kind": "bulk",
+"client": "GRAVITON RESEARCH CAPITAL LLP",
+"side": "BUY",
+"qty": 15380596.0,
+"price": 206.19
+},
+{
+"date": "2026-12-14",
+"symbol": "SWIGGY",
+"kind": "bulk",
+"client": "GRAVITON RESEARCH CAPITAL LLP",
+"side": "SELL",
+"qty": 15483692.0,
+"price": 206.58
+},
+{
+"date": "2026-12-14",
+"symbol": "TAC",
+"kind": "bulk",
+"client": "VENUS INVESTMENTS VCC - VENUS STELLAR FUND",
+"side": "BUY",
+"qty": 200000.0,
+"price": 313.85
+},
+{
+"date": "2026-12-14",
+"symbol": "TAC",
+"kind": "bulk",
+"client": "EBISU GLOBAL OPPORTUNITIES FUND LIMITED",
+"side": "BUY",
+"qty": 250000.0,
+"price": 310.04
+},
+{
+"date": "2026-12-14",
+"symbol": "TAC",
+"kind": "bulk",
+"client": "VIJAY KISHANLAL KEDIA",
+"side": "SELL",
+"qty": 600000.0,
+"price": 312.26
+},
+{
+"date": "2026-12-14",
+"symbol": "UNIVAFOODS",
+"kind": "bulk",
+"client": "UDAY RAMESH SHAH",
+"side": "SELL",
+"qty": 84079.0,
+"price": 10.44
+},
+{
+"date": "2026-12-14",
+"symbol": "YOGIRAJ",
+"kind": "bulk",
+"client": "VIKASA INDIA EIF I FUND - SHARE CLASS P",
+"side": "BUY",
+"qty": 185600.0,
+"price": 81.0
+},
+{
+"date": "2026-12-14",
+"symbol": "YOGIRAJ",
+"kind": "bulk",
+"client": "VIRTI ENTERPRISE",
+"side": "BUY",
+"qty": 164800.0,
+"price": 81.0
 }
 ]
