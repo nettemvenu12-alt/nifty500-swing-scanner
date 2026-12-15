@@ -59,7 +59,9 @@
   "S:CIPLA": "13:15",
   "S:BHEL": "14:15",
   "S:ETERNAL": "14:45",
-  "S:NAUKRI": "15:15"
+  "S:NAUKRI": "15:15",
+  "S:SUNPHARMA": "17:00",
+  "B:LT": "17:00"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -273,7 +275,8 @@
   "2026-12-15:PERSISTENT": "OPEN",
   "2026-12-15:LODHA": "OPEN",
   "2026-12-15:TVSMOTOR": "OPEN",
-  "2026-12-15:NYKAA": "OPEN"
+  "2026-12-15:NYKAA": "OPEN",
+  "2026-12-15:KALYANKJIL": "OPEN"
  },
  "weekly_sent": "2026-W50",
  "bigfalls_sent": "2026-12-15"
