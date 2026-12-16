@@ -42,7 +42,10 @@
   "S:360ONE": "09:15",
   "S:PIDILITIND": "09:15",
   "S:ENDURANCE": "10:03",
-  "F:MAHABANK": "10:03"
+  "F:MAHABANK": "10:03",
+  "S:SUNPHARMA": "11:15",
+  "S:MEESHO": "11:15",
+  "B:LT": "11:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
