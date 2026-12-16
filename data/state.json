@@ -210,7 +210,7 @@
   "2026-12-07:COFORGE": "OPEN",
   "2026-12-07:ANTHEM": "OPEN",
   "2026-12-07:LAURUSLABS": "OPEN",
-  "2026-12-07:DRREDDY": "OPEN",
+  "2026-12-07:DRREDDY": "STOP",
   "2026-12-07:NYKAA": "T1 HIT (running)",
   "2026-12-07:PERSISTENT": "OPEN",
   "2026-12-07:KPRMILL": "OPEN",
@@ -273,5 +273,5 @@
   "2026-12-16:SOLARINDS": "OPEN"
  },
  "weekly_sent": "2026-W50",
- "bigfalls_sent": "2026-12-15"
+ "bigfalls_sent": "2026-12-16"
 }
