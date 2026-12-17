@@ -46,7 +46,10 @@
   "S:ZYDUSLIFE": "11:15",
   "B:GLENMARK": "11:15",
   "S:MEESHO": "12:15",
-  "B:ZYDUSLIFE": "12:15"
+  "B:ZYDUSLIFE": "12:15",
+  "S:BANKBARODA": "13:15",
+  "F:SWIGGY": "13:15",
+  "F:PIRAMALFIN": "13:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
