@@ -42,7 +42,9 @@
   "S:MOTHERSON": "10:15",
   "S:MEDANTA": "10:15",
   "S:ETERNAL": "10:15",
-  "F:PATANJALI": "10:15"
+  "F:PATANJALI": "10:15",
+  "S:ZYDUSLIFE": "11:15",
+  "B:GLENMARK": "11:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
