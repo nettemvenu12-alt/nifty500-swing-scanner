@@ -36,7 +36,13 @@
   "S:MOTILALOFS": "09:16",
   "S:ICICIBANK": "09:16",
   "S:SIEMENS": "09:16",
-  "S:360ONE": "09:16"
+  "S:360ONE": "09:16",
+  "S:INDIGO": "10:15",
+  "S:TECHM": "10:15",
+  "S:MOTHERSON": "10:15",
+  "S:MEDANTA": "10:15",
+  "S:ETERNAL": "10:15",
+  "F:PATANJALI": "10:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -71,7 +77,7 @@
   "2026-11-17:GROWW": "OPEN",
   "2026-11-17:KPRMILL": "OPEN",
   "2026-11-17:MAHABANK": "T1 + EXIT AT COST",
-  "2026-11-17:MOTILALOFS": "T1 HIT (running)",
+  "2026-11-17:MOTILALOFS": "T1 + EXIT AT COST",
   "2026-11-17:TMCV": "OPEN",
   "2026-11-17:GVT&D": "OPEN",
   "2026-11-17:COFORGE": "T1 + EXIT AT COST",
