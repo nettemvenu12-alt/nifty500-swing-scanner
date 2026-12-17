@@ -102,7 +102,7 @@
   "2026-11-19:FLUOROCHEM": "T1 HIT (running)",
   "2026-11-19:LGEINDIA": "OPEN",
   "2026-11-19:BHEL": "OPEN",
-  "2026-11-20:APOLLOHOSP": "OPEN",
+  "2026-11-20:APOLLOHOSP": "T1 HIT (running)",
   "2026-11-20:TECHM": "OPEN",
   "2026-11-20:COFORGE": "OPEN",
   "2026-11-20:NYKAA": "T1 HIT (running)",
@@ -271,5 +271,5 @@
   "2026-12-16:SOLARINDS": "OPEN"
  },
  "weekly_sent": "2026-W50",
- "bigfalls_sent": "2026-12-16"
+ "bigfalls_sent": "2026-12-17"
 }
