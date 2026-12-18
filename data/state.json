@@ -49,7 +49,9 @@
   "B:SUNPHARMA": "11:15",
   "B:ALKEM": "12:16",
   "S:INDUSINDBK": "13:16",
-  "S:BOSCHLTD": "14:45"
+  "S:BOSCHLTD": "14:45",
+  "S:LENSKART": "15:16",
+  "B:CIPLA": "15:16"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -142,7 +144,7 @@
   "2026-11-27:GROWW": "OPEN",
   "2026-11-27:COFORGE": "T1 HIT (running)",
   "2026-11-27:HAL": "T1 HIT (running)",
-  "2026-11-27:SOLARINDS": "T1 + TRAIL EXIT",
+  "2026-11-27:SOLARINDS": "T1 HIT (running)",
   "2026-11-27:TORNTPHARM": "OPEN",
   "2026-11-30:ABB": "OPEN",
   "2026-11-30:FEDERALBNK": "STOP",
