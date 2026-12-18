@@ -32,7 +32,17 @@
   "S:BANKBARODA": "09:15",
   "S:ICICIBANK": "09:15",
   "S:CIPLA": "09:15",
-  "S:360ONE": "09:15"
+  "S:360ONE": "09:15",
+  "S:SIEMENS": "10:15",
+  "S:SUNPHARMA": "10:15",
+  "S:APOLLOHOSP": "10:15",
+  "S:MEDANTA": "10:15",
+  "S:ASTERDM": "10:15",
+  "S:TECHM": "10:15",
+  "S:NH": "10:15",
+  "B:BSE": "10:15",
+  "F:WAAREEENER": "10:15",
+  "F:PREMIERENE": "10:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -114,7 +124,7 @@
   "2026-11-26:MOTHERSON": "OPEN",
   "2026-11-26:COFORGE": "OPEN",
   "2026-11-26:LAURUSLABS": "OPEN",
-  "2026-11-26:PRESTIGE": "OPEN",
+  "2026-11-26:PRESTIGE": "STOP",
   "2026-11-26:MCX": "T1 HIT (running)",
   "2026-11-26:LODHA": "T1 + EXIT AT COST",
   "2026-11-26:BAJAJHLDNG": "OPEN",
@@ -249,7 +259,8 @@
   "2026-12-15:NYKAA": "OPEN",
   "2026-12-15:KALYANKJIL": "OPEN",
   "2026-12-16:MOTHERSON": "OPEN",
-  "2026-12-16:SOLARINDS": "OPEN"
+  "2026-12-16:SOLARINDS": "OPEN",
+  "2026-12-18:BSE": "OPEN"
  },
  "weekly_sent": "2026-W50",
  "bigfalls_sent": "2026-12-17"
