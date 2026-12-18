@@ -42,7 +42,11 @@
   "S:NH": "10:15",
   "B:BSE": "10:15",
   "F:WAAREEENER": "10:15",
-  "F:PREMIERENE": "10:15"
+  "F:PREMIERENE": "10:15",
+  "S:BANKINDIA": "11:15",
+  "S:PHOENIXLTD": "11:15",
+  "S:PNB": "11:15",
+  "B:SUNPHARMA": "11:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
