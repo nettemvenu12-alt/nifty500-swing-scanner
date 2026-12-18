@@ -51,7 +51,12 @@
   "S:INDUSINDBK": "13:16",
   "S:BOSCHLTD": "14:45",
   "S:LENSKART": "15:16",
-  "B:CIPLA": "15:16"
+  "B:CIPLA": "15:16",
+  "S:COFORGE": "17:01",
+  "S:PETRONET": "17:01",
+  "B:LUPIN": "17:01",
+  "B:INDUSINDBK": "17:01",
+  "B:GROWW": "17:01"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -271,6 +276,6 @@
   "2026-12-16:SOLARINDS": "OPEN",
   "2026-12-18:BSE": "OPEN"
  },
- "weekly_sent": "2026-W50",
+ "weekly_sent": "2026-W51",
  "bigfalls_sent": "2026-12-18"
 }
