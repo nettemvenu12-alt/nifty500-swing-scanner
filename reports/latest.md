@@ -1,43 +1,43 @@
 # Nifty 500 Swing & BTST Scan — 2026-12-21
 
-_Generated 2026-12-21 10:15 IST_
+_Generated 2026-12-21 11:16 IST_
 
-**Market:** POSITIVE (Nifty 500 23936.95, 1M 0.17%, RSI 51.8) · 47.4% stocks above 50 EMA · 49.4% above 200 EMA · 8 at 52W high
+**Market:** POSITIVE (Nifty 500 23965.55, 1M 0.29%, RSI 52.6) · 47.0% stocks above 50 EMA · 50.2% above 200 EMA · 10 at 52W high
 
 ## ⭐ Top pick (simple answer: buy this one)
 
-**AUROPHARMA** – Aurobindo Pharma Ltd. · ★★★★★ WATCHLIST · score 95.1/100
-Setup: Uptrend · Buy ~₹1965.5 · Stop ₹1855.4 (-5.6%) · T1 ₹2063.78 (+5%) · T2 ₹2162.05 (+10%) · up to 60 days
+**AUROPHARMA** – Aurobindo Pharma Ltd. · ★★★★★ WATCHLIST · score 95.3/100
+Setup: Uptrend · Buy ~₹1964.7 · Stop ₹1855.4 (-5.6%) · T1 ₹2062.93 (+5%) · T2 ₹2161.17 (+10%) · up to 60 days
 
 ## Swing picks (hold up to 60 days, target 5–10%)
 
 | # | Stock | Rating | Score | Setup | Buy | Stop | T1 | T2 | Hist win% | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **AUROPHARMA** | ★★★★★ WATCHLIST | 95.1 | Uptrend | 1965.5 | 1855.4 | 2063.78 | 2162.05 | 64.3 |  |
-| 2 | **BSE** | ★★★★★ WATCHLIST | 89.9 | Uptrend | 4288.5 | 3957.53 | 4502.92 | 4717.35 | 75.0 | Trading below today's VWAP – wait |
-| 3 | **HAL** | ★★★★★ WATCHLIST | 84.5 | Uptrend | 5795.0 | 5411.26 | 6084.75 | 6374.5 | 61.5 | Trading below today's VWAP – wait; RSI overbought – wait for dip |
-| 4 | **MEDANTA** | ★★★★★ WATCHLIST | 82.0 | Uptrend | 1563.5 | 1475.9 | 1641.68 | 1719.85 | 50.0 | Trading below today's VWAP – wait |
-| 5 | **ETERNAL** | ★★★★★ WATCHLIST | 81.6 | Uptrend | 401.9 | 377.37 | 421.99 | 442.09 | 60.0 | Trading below today's VWAP – wait |
-| 6 | **SOLARINDS** | ★★★★★ WATCHLIST | 81.3 | Uptrend | 20380.0 | 19585.0 | 21399.0 | 22418.0 | 81.8 |  |
-| 7 | **GROWW** | ★★★★★ WATCHLIST | 80.9 | Uptrend | 244.1 | 230.31 | 256.31 | 268.51 | 65.9 | Trading below today's VWAP – wait |
-| 8 | **BOSCHLTD** | ★★★★★ WATCHLIST | 80.1 | Uptrend | 57780.0 | 56035.0 | 60669.0 | 63558.0 | 80.0 | Trading below today's VWAP – wait |
-| 9 | **TECHM** | ★★★★☆ WATCHLIST | 78.8 | Uptrend | 950.6 | 917.0 | 998.13 | 1045.66 | 71.4 | Trading below today's VWAP – wait |
-| 10 | **GLENMARK** | ★★★★☆ WATCHLIST | 78.5 | Uptrend | 3266.6 | 3027.11 | 3429.93 | 3593.26 | 75.0 |  |
-| 11 | **DIVISLAB** | ★★★★☆ WATCHLIST | 78.4 | Uptrend | 12632.0 | 12253.04 | 13263.6 | 13895.2 | 62.5 | Trading below today's VWAP – wait |
-| 12 | **LT** | ★★★★☆ WATCHLIST | 77.8 | Uptrend | 4310.8 | 4131.75 | 4526.34 | 4741.88 | 50.0 | Trading below today's VWAP – wait |
-| 13 | **KALYANKJIL** | ★★★★☆ WATCHLIST | 77.4 | Uptrend | 685.8 | 660.5 | 720.09 | 754.38 | 87.5 | Trading below today's VWAP – wait |
-| 14 | **FLUOROCHEM** | ★★★★☆ WATCHLIST | 76.9 | Uptrend | 5497.7 | 5332.77 | 5772.59 | 6047.47 | 85.7 |  |
-| 15 | **APOLLOHOSP** | ★★★★☆ WATCHLIST | 76.4 | Uptrend | 9586.0 | 9255.0 | 10065.3 | 10544.6 | 62.5 |  |
-| 16 | **MCX** | ★★★★☆ WATCHLIST | 76.4 | Uptrend | 4085.0 | 3915.0 | 4289.25 | 4493.5 | 62.5 | Trading below today's VWAP – wait |
-| 17 | **BHEL** | ★★★★☆ WATCHLIST | 76.1 | Uptrend | 452.2 | 421.88 | 474.81 | 497.42 | 92.3 | Trading below today's VWAP – wait |
-| 18 | **EICHERMOT** | ★★★★☆ WATCHLIST | 74.7 | Uptrend | 8439.0 | 8110.0 | 8860.95 | 9282.9 | 66.7 | Trading below today's VWAP – wait |
-| 19 | **LTTS** | ★★★★☆ WATCHLIST | 74.1 | Uptrend | 4462.9 | 4329.01 | 4686.04 | 4909.19 | 50.0 | Trading below today's VWAP – wait |
-| 20 | **360ONE** | ★★★★☆ WATCHLIST | 71.8 | Uptrend | 1269.5 | 1221.1 | 1332.98 | 1396.45 | 62.5 |  |
-| 21 | **BANKBARODA** | ★★★★☆ WATCHLIST | 71.8 | Uptrend | 294.9 | 284.75 | 309.64 | 324.39 | 66.7 | Trading below today's VWAP – wait |
-| 22 | **MANKIND** | ★★★★☆ WATCHLIST | 71.2 | Uptrend | 2802.7 | 2718.62 | 2942.83 | 3082.97 | 50.0 | Trading below today's VWAP – wait |
-| 23 | **NYKAA** | ★★★★☆ WATCHLIST | 71.2 | Uptrend | 377.7 | 362.7 | 396.59 | 415.47 | 42.9 | Trading below today's VWAP – wait |
-| 24 | **MARICO** | ★★★★☆ WATCHLIST | 70.8 | Uptrend | 950.5 | 921.98 | 998.03 | 1045.55 | 65.9 | Trading below today's VWAP – wait |
-| 25 | **BANKINDIA** | ★★★☆☆ WATCHLIST | 68.9 | Uptrend | 164.96 | 160.01 | 173.21 | 181.46 | 66.7 | Trading below today's VWAP – wait |
+| 1 | **AUROPHARMA** | ★★★★★ WATCHLIST | 95.3 | Uptrend | 1964.7 | 1855.4 | 2062.93 | 2161.17 | 64.3 |  |
+| 2 | **BSE** | ★★★★★ WATCHLIST | 89.1 | Uptrend | 4302.0 | 3969.07 | 4517.1 | 4732.2 | 75.0 | Trading below today's VWAP – wait |
+| 3 | **MEDANTA** | ★★★★★ WATCHLIST | 88.7 | Uptrend | 1567.7 | 1475.9 | 1646.08 | 1724.47 | 50.0 |  |
+| 4 | **GROWW** | ★★★★★ WATCHLIST | 84.1 | Uptrend | 243.38 | 230.31 | 255.55 | 267.72 | 65.9 | Trading below today's VWAP – wait |
+| 5 | **HAL** | ★★★★★ WATCHLIST | 83.9 | Uptrend | 5823.0 | 5439.26 | 6114.15 | 6405.3 | 61.5 | Trading below today's VWAP – wait; RSI overbought – wait for dip |
+| 6 | **BOSCHLTD** | ★★★★★ WATCHLIST | 82.8 | Uptrend | 56815.0 | 55110.55 | 59655.75 | 62496.5 | 80.0 | Trading below today's VWAP – wait |
+| 7 | **GLENMARK** | ★★★★★ WATCHLIST | 81.5 | Uptrend | 3299.2 | 3052.92 | 3464.16 | 3629.12 | 75.0 | RSI overbought – wait for dip |
+| 8 | **ABB** | ★★★★☆ WATCHLIST | 79.3 | Uptrend | 7560.0 | 7288.0 | 7938.0 | 8316.0 | 77.8 |  |
+| 9 | **FLUOROCHEM** | ★★★★☆ WATCHLIST | 78.1 | Uptrend | 5506.9 | 5335.0 | 5782.24 | 6057.59 | 85.7 |  |
+| 10 | **KALYANKJIL** | ★★★★☆ WATCHLIST | 77.8 | Uptrend | 686.05 | 660.5 | 720.35 | 754.65 | 87.5 | Trading below today's VWAP – wait |
+| 11 | **ETERNAL** | ★★★★☆ WATCHLIST | 76.5 | Uptrend | 401.25 | 376.53 | 421.31 | 441.38 | 60.0 | Trading below today's VWAP – wait |
+| 12 | **DIVISLAB** | ★★★★☆ WATCHLIST | 76.4 | Uptrend | 12631.0 | 12252.07 | 13262.55 | 13894.1 | 62.5 | Trading below today's VWAP – wait |
+| 13 | **LTTS** | ★★★★☆ WATCHLIST | 75.9 | Uptrend | 4455.0 | 4321.35 | 4677.75 | 4900.5 | 50.0 | Trading below today's VWAP – wait |
+| 14 | **MANKIND** | ★★★★☆ WATCHLIST | 74.6 | Uptrend | 2804.8 | 2720.66 | 2945.04 | 3085.28 | 50.0 |  |
+| 15 | **MCX** | ★★★★☆ WATCHLIST | 74.5 | Uptrend | 4094.0 | 3915.0 | 4298.7 | 4503.4 | 62.5 | Trading below today's VWAP – wait |
+| 16 | **TECHM** | ★★★★☆ WATCHLIST | 74.4 | Uptrend | 953.7 | 917.0 | 1001.39 | 1049.07 | 71.4 | Trading below today's VWAP – wait |
+| 17 | **NYKAA** | ★★★★☆ WATCHLIST | 74.1 | Uptrend | 376.65 | 362.7 | 395.48 | 414.31 | 42.9 | Trading below today's VWAP – wait |
+| 18 | **MEESHO** | ★★★★☆ WATCHLIST | 73.4 | Uptrend | 263.7 | 255.79 | 276.89 | 290.07 | 65.9 |  |
+| 19 | **EICHERMOT** | ★★★★☆ WATCHLIST | 73.1 | Uptrend | 8416.0 | 8110.0 | 8836.8 | 9257.6 | 66.7 | Trading below today's VWAP – wait |
+| 20 | **KPRMILL** | ★★★★☆ WATCHLIST | 71.4 | Uptrend | 1238.8 | 1201.64 | 1300.74 | 1362.68 | 55.6 |  |
+| 21 | **LT** | ★★★★☆ WATCHLIST | 70.6 | Uptrend | 4306.9 | 4125.68 | 4522.24 | 4737.59 | 50.0 | Trading below today's VWAP – wait |
+| 22 | **SOLARINDS** | ★★★☆☆ WATCHLIST | 69.6 | Uptrend | 20180.0 | 19574.6 | 21189.0 | 22198.0 | 81.8 | Trading below today's VWAP – wait |
+| 23 | **BANKBARODA** | ★★★☆☆ WATCHLIST | 68.3 | Uptrend | 292.1 | 283.34 | 306.71 | 321.31 | 66.7 | Trading below today's VWAP – wait |
+| 24 | **CIPLA** | ★★★☆☆ WATCHLIST | 67.9 | Uptrend | 1555.0 | 1476.9 | 1632.75 | 1710.5 | 65.9 | Trading below today's VWAP – wait |
+| 25 | **MARICO** | ★★★☆☆ WATCHLIST | 67.9 | Uptrend | 951.05 | 922.52 | 998.6 | 1046.15 | 65.9 | Trading below today's VWAP – wait |
 
 ## BTST (buy near close today, sell tomorrow)
 
@@ -47,15 +47,15 @@ No BTST setups today.
 
 | Setup | Trades | Hit +5% before stop | Hit +10% | Profitable % | Avg result % | Stopped % |
 |---|---|---|---|---|---|---|
-| A+ Momentum | 5200 | 63.2 | 32.9 | 63.3 | 1.43 | 36.3 |
-| Results Gap | 228 | 75.4 | 39.5 | 75.4 | 1.81 | 24.1 |
+| A+ Momentum | 5199 | 63.2 | 33.0 | 63.3 | 1.43 | 36.4 |
+| Results Gap | 229 | 75.5 | 39.3 | 75.5 | 1.82 | 24.0 |
 | Breakout | 2960 | 65.9 | 34.0 | 66.3 | 1.49 | 33.1 |
-| 52W High | 3768 | 65.7 | 34.2 | 66.0 | 1.51 | 33.5 |
-| Squeeze | 2736 | 60.3 | 29.7 | 60.7 | 0.9 | 38.7 |
-| Pullback | 9478 | 57.4 | 29.7 | 57.5 | 1.07 | 42.4 |
+| 52W High | 3769 | 65.7 | 34.2 | 66.1 | 1.51 | 33.5 |
+| Squeeze | 2736 | 60.3 | 29.8 | 60.7 | 0.9 | 38.7 |
+| Pullback | 9478 | 57.4 | 29.7 | 57.4 | 1.07 | 42.4 |
 
-BTST: 3962 trades · gap-up next day 72.0% · touched +1% next day 70.9% · avg open 0.42% · avg best 2.37%
+BTST: 3961 trades · gap-up next day 71.9% · touched +1% next day 70.9% · avg open 0.42% · avg best 2.38%
 
-## Live track record: 49 closed picks · win 44.9% · avg -2.34% · 66 open
+## Live track record: 50 closed picks · win 44.0% · avg -2.41% · 65 open
 
 > Educational screener, not investment advice. No system wins 99% of the time; always use the stop-loss and size positions so one loss is small.
