@@ -43,7 +43,10 @@
   "F:MAHABANK": "11:16",
   "F:BLUESTARCO": "13:15",
   "F:LUPIN": "13:15",
-  "F:WAAREEENER": "14:15"
+  "F:WAAREEENER": "14:15",
+  "F:INDIANB": "14:45",
+  "F:UNIONBANK": "14:45",
+  "F:PNB": "14:45"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -196,7 +199,7 @@
   "2026-12-07:TECHM": "OPEN",
   "2026-12-07:MEDANTA": "OPEN",
   "2026-12-07:BOSCHLTD": "T1 HIT (running)",
-  "2026-12-07:BANKINDIA": "OPEN",
+  "2026-12-07:BANKINDIA": "STOP",
   "2026-12-07:COFORGE": "OPEN",
   "2026-12-07:ANTHEM": "OPEN",
   "2026-12-07:LAURUSLABS": "OPEN",
@@ -264,5 +267,5 @@
   "2026-12-18:BSE": "OPEN"
  },
  "weekly_sent": "2026-W51",
- "bigfalls_sent": "2026-12-18"
+ "bigfalls_sent": "2026-12-21"
 }
