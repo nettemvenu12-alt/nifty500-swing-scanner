@@ -33,7 +33,12 @@
   "S:TORNTPHARM": "09:15",
   "S:INDUSINDBK": "09:15",
   "F:NH": "09:15",
-  "F:ADANIENT": "09:15"
+  "F:ADANIENT": "09:15",
+  "S:SOLARINDS": "10:15",
+  "S:BOSCHLTD": "10:15",
+  "S:GLENMARK": "10:15",
+  "F:KALYANKJIL": "10:15",
+  "F:LGEINDIA": "10:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -161,7 +166,7 @@
   "2026-12-02:NYKAA": "T1 HIT (running)",
   "2026-12-03:NYKAA": "T1 + EXIT AT COST",
   "2026-12-03:COFORGE": "OPEN",
-  "2026-12-03:UNOMINDA": "OPEN",
+  "2026-12-03:UNOMINDA": "STOP",
   "2026-12-03:APARINDS": "OPEN",
   "2026-12-03:MOTHERSON": "OPEN",
   "2026-12-03:FLUOROCHEM": "T1 HIT (running)",
