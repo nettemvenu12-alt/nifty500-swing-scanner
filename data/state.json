@@ -30,7 +30,9 @@
   "S:ETERNAL": "10:15",
   "S:APOLLOHOSP": "10:15",
   "S:KPRMILL": "10:15",
-  "F:HEXT": "10:15"
+  "F:HEXT": "10:15",
+  "S:ZYDUSLIFE": "11:15",
+  "S:HAL": "11:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
