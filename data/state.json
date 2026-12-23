@@ -24,7 +24,13 @@
   "S:LT": "09:15",
   "S:INDUSINDBK": "09:15",
   "S:TORNTPHARM": "09:15",
-  "S:360ONE": "09:15"
+  "S:360ONE": "09:15",
+  "S:ANTHEM": "10:15",
+  "S:PHOENIXLTD": "10:15",
+  "S:ETERNAL": "10:15",
+  "S:APOLLOHOSP": "10:15",
+  "S:KPRMILL": "10:15",
+  "F:HEXT": "10:15"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -180,7 +186,7 @@
   "2026-12-07:BANKINDIA": "STOP",
   "2026-12-07:COFORGE": "OPEN",
   "2026-12-07:ANTHEM": "OPEN",
-  "2026-12-07:LAURUSLABS": "OPEN",
+  "2026-12-07:LAURUSLABS": "T1 HIT (running)",
   "2026-12-07:DRREDDY": "STOP",
   "2026-12-07:NYKAA": "T1 HIT (running)",
   "2026-12-07:PERSISTENT": "OPEN",
