@@ -33,7 +33,8 @@
   "F:HEXT": "10:15",
   "S:ZYDUSLIFE": "11:15",
   "S:HAL": "11:15",
-  "S:BANKBARODA": "13:15"
+  "S:BANKBARODA": "13:15",
+  "S:PETRONET": "14:45"
  },
  "status": {
   "2026-11-13:MCX": "T1 HIT (running)",
@@ -254,5 +255,5 @@
   "2026-12-18:BSE": "OPEN"
  },
  "weekly_sent": "2026-W51",
- "bigfalls_sent": "2026-12-22"
+ "bigfalls_sent": "2026-12-23"
 }
